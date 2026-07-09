@@ -1,0 +1,1001 @@
+Student ID,College,Branch,CGPA,Internships,Projects,Skills,Gender,Soft Skills,Placement Status,Placed Company
+S1001,College D,CSE,9.45,4,5,Python,Male,Excellent,Placed,TCS
+S1002,College A,Electrical,9.85,1,0,None,Male,Average,Placed,Amazon
+S1003,College C,ECE,7.49,4,3,Data Science,Other,Good,Placed,Wipro
+S1004,College A,Electrical,5.2,3,6,Python,Female,Excellent,Not Placed,None
+S1005,College E,ECE,7.14,0,5,Data Science,Other,Good,Placed,Wipro
+S1006,College E,Electrical,6.16,4,5,SQL,Female,Average,Placed,Amazon
+S1007,College D,Civil,5.28,3,10,C++,Other,Excellent,Not Placed,None
+S1008,College B,Civil,7.62,2,2,None,Female,Excellent,Not Placed,None
+S1009,College B,ECE,8.09,0,9,Data Science,Male,Average,Not Placed,None
+S1010,College B,Electrical,7.72,3,9,Java,Male,Poor,Placed,Wipro
+S1011,College A,Civil,7.31,1,7,Data Science,Other,Good,Not Placed,None
+S1012,College B,Mechanical,5.72,0,6,Python,Other,Average,Placed,TCS
+S1013,College C,CSE,5.72,2,7,Python,Male,Excellent,Placed,Microsoft
+S1014,College C,IT,7.92,1,7,Machine Learning,Male,Excellent,Placed,None
+S1015,College E,ECE,8.78,2,10,C++,Female,Excellent,Not Placed,None
+S1016,College D,IT,5.16,5,5,None,Other,Poor,Not Placed,None
+S1017,College C,Civil,5.73,3,9,Python,Male,Poor,Placed,Amazon
+S1018,College B,Mechanical,9.11,3,4,C++,Other,Excellent,Not Placed,None
+S1019,College C,Electrical,5.67,2,7,None,Other,Excellent,Not Placed,None
+S1020,College A,Electrical,8.31,5,10,Python,Male,Good,Placed,None
+S1021,College B,CSE,6.64,3,8,C++,Female,Good,Not Placed,None
+S1022,College B,Electrical,8.93,2,6,Java,Male,Good,Placed,Google
+S1023,College C,Mechanical,5.8,5,7,Machine Learning,Male,Good,Not Placed,None
+S1024,College E,Civil,9.72,5,2,Data Science,Other,Excellent,Not Placed,None
+S1025,College B,CSE,5.22,0,9,Java,Female,Excellent,Not Placed,None
+S1026,College D,Civil,5.62,2,5,None,Other,Excellent,Placed,Microsoft
+S1027,College D,CSE,7.33,4,2,C++,Other,Poor,Not Placed,None
+S1028,College C,IT,8.88,0,9,Java,Female,Good,Placed,Google
+S1029,College B,Electrical,8.24,5,7,Java,Female,Good,Not Placed,None
+S1030,College C,Mechanical,8.07,2,1,Java,Male,Poor,Not Placed,None
+S1031,College B,ECE,7.22,3,0,None,Male,Poor,Placed,TCS
+S1032,College A,Civil,9.19,2,10,Machine Learning,Male,Poor,Placed,Wipro
+S1033,College D,Mechanical,9.61,1,8,Data Science,Other,Poor,Placed,Infosys
+S1034,College C,ECE,6.23,3,2,Python,Male,Average,Placed,Amazon
+S1035,College E,ECE,7.98,3,10,SQL,Other,Good,Not Placed,None
+S1036,College C,Mechanical,8.79,1,10,None,Male,Average,Placed,TCS
+S1037,College D,Electrical,7.37,3,0,Java,Male,Poor,Placed,Amazon
+S1038,College C,ECE,5.24,1,5,Machine Learning,Other,Good,Placed,None
+S1039,College B,Mechanical,8.15,0,8,C++,Other,Good,Placed,Microsoft
+S1040,College B,CSE,5.49,3,6,Data Science,Male,Excellent,Not Placed,None
+S1041,College A,Electrical,5.64,1,8,C++,Male,Excellent,Not Placed,None
+S1042,College E,IT,9.47,4,2,None,Male,Excellent,Not Placed,None
+S1043,College A,IT,8.66,3,3,Python,Male,Excellent,Placed,Wipro
+S1044,College E,Electrical,6.08,4,1,Machine Learning,Male,Excellent,Placed,Amazon
+S1045,College D,Mechanical,6.97,5,10,None,Other,Excellent,Placed,Wipro
+S1046,College B,CSE,8.8,0,6,Java,Female,Poor,Placed,TCS
+S1047,College A,Electrical,7.72,1,8,Python,Female,Good,Placed,Amazon
+S1048,College C,Mechanical,5.37,0,4,SQL,Female,Good,Not Placed,None
+S1049,College D,ECE,8.76,3,4,Machine Learning,Other,Poor,Placed,Microsoft
+S1050,College E,ECE,8.77,4,4,Data Science,Male,Good,Placed,None
+S1051,College D,CSE,5.36,0,7,Java,Other,Good,Not Placed,None
+S1052,College A,ECE,5.77,0,2,None,Male,Average,Placed,None
+S1053,College A,Mechanical,7.35,1,3,Machine Learning,Male,Poor,Not Placed,None
+S1054,College A,Electrical,9.23,2,4,Data Science,Other,Average,Not Placed,None
+S1055,College B,Civil,5.44,5,0,Data Science,Female,Good,Not Placed,None
+S1056,College E,Mechanical,6.91,2,4,SQL,Male,Excellent,Not Placed,None
+S1057,College A,Civil,9.7,2,5,SQL,Male,Good,Not Placed,None
+S1058,College A,IT,8.86,3,3,Machine Learning,Female,Good,Not Placed,None
+S1059,College E,ECE,6.84,1,2,None,Male,Average,Not Placed,None
+S1060,College C,Mechanical,6.74,2,1,Python,Other,Average,Placed,Infosys
+S1061,College A,IT,5.25,4,1,Data Science,Other,Excellent,Placed,None
+S1062,College B,CSE,7.24,4,2,Machine Learning,Male,Good,Not Placed,None
+S1063,College E,Mechanical,6.23,1,6,SQL,Other,Poor,Placed,Microsoft
+S1064,College D,IT,5.44,5,3,None,Female,Average,Not Placed,None
+S1065,College C,ECE,7.25,5,6,Machine Learning,Male,Average,Placed,Infosys
+S1066,College E,IT,8.8,3,6,None,Female,Good,Placed,Google
+S1067,College C,Electrical,9.06,4,10,SQL,Female,Poor,Not Placed,None
+S1068,College A,Electrical,7.54,1,6,SQL,Female,Excellent,Placed,TCS
+S1069,College E,IT,6.55,0,8,None,Other,Average,Not Placed,None
+S1070,College C,CSE,7.51,1,6,Machine Learning,Male,Average,Placed,Wipro
+S1071,College B,Electrical,6.81,4,3,SQL,Other,Excellent,Placed,Google
+S1072,College B,Civil,7.62,4,8,C++,Female,Poor,Not Placed,None
+S1073,College A,Civil,7.84,2,3,Machine Learning,Female,Excellent,Placed,Wipro
+S1074,College C,Electrical,7.05,2,6,Data Science,Female,Average,Placed,Microsoft
+S1075,College E,IT,5.67,4,9,Machine Learning,Other,Average,Placed,Google
+S1076,College E,IT,7.56,2,0,Data Science,Female,Poor,Not Placed,None
+S1077,College A,Mechanical,7.43,2,5,Python,Female,Average,Not Placed,None
+S1078,College C,CSE,8.88,4,0,C++,Other,Good,Placed,None
+S1079,College A,ECE,7.76,4,3,None,Female,Poor,Not Placed,None
+S1080,College C,IT,6.71,0,7,SQL,Other,Excellent,Not Placed,None
+S1081,College D,ECE,8.03,4,10,SQL,Other,Poor,Placed,TCS
+S1082,College D,ECE,7.54,3,2,Java,Other,Excellent,Not Placed,None
+S1083,College D,IT,5.74,2,9,C++,Female,Excellent,Placed,TCS
+S1084,College E,Civil,8.64,1,5,Java,Female,Good,Not Placed,None
+S1085,College D,Civil,7.18,2,2,Data Science,Other,Average,Not Placed,None
+S1086,College B,Mechanical,6.97,4,10,Java,Female,Excellent,Placed,Wipro
+S1087,College D,CSE,6.73,2,7,C++,Female,Good,Not Placed,None
+S1088,College D,CSE,6.23,2,2,None,Other,Excellent,Placed,Amazon
+S1089,College E,CSE,9.51,3,9,Data Science,Other,Good,Placed,None
+S1090,College A,CSE,6.75,4,9,Java,Other,Excellent,Not Placed,None
+S1091,College C,Civil,6.62,4,8,Machine Learning,Female,Excellent,Not Placed,None
+S1092,College A,Electrical,6.88,0,0,SQL,Other,Poor,Placed,None
+S1093,College E,Mechanical,9.66,5,1,Data Science,Other,Excellent,Not Placed,None
+S1094,College D,CSE,5.75,4,3,Java,Male,Poor,Not Placed,None
+S1095,College C,Civil,8.73,2,6,None,Male,Excellent,Placed,Microsoft
+S1096,College A,IT,6.63,3,3,None,Male,Poor,Not Placed,None
+S1097,College B,CSE,6.04,4,5,Python,Male,Poor,Not Placed,None
+S1098,College C,Civil,8.94,2,4,Python,Female,Average,Placed,TCS
+S1099,College D,Civil,8.28,0,1,C++,Other,Average,Placed,TCS
+S1100,College D,CSE,7.11,0,9,C++,Female,Poor,Placed,TCS
+S1101,College D,IT,9.74,4,2,Python,Other,Poor,Placed,TCS
+S1102,College B,Mechanical,9.02,3,4,None,Female,Excellent,Placed,Amazon
+S1103,College B,ECE,9.46,2,7,Python,Female,Good,Not Placed,None
+S1104,College C,Electrical,9.8,0,8,None,Female,Poor,Placed,Amazon
+S1105,College B,ECE,6.54,3,2,Machine Learning,Other,Average,Not Placed,None
+S1106,College C,ECE,9.62,2,8,Java,Female,Good,Placed,Google
+S1107,College E,ECE,8.45,2,8,C++,Female,Average,Not Placed,None
+S1108,College D,Mechanical,9.49,4,2,SQL,Female,Excellent,Not Placed,None
+S1109,College A,ECE,6.68,1,1,Machine Learning,Other,Excellent,Placed,Google
+S1110,College B,IT,9.42,1,1,Python,Female,Poor,Not Placed,None
+S1111,College A,CSE,9.26,2,7,Data Science,Female,Good,Placed,Microsoft
+S1112,College D,Mechanical,9.26,2,2,Java,Other,Poor,Not Placed,None
+S1113,College E,IT,7.73,3,9,None,Female,Good,Placed,TCS
+S1114,College C,ECE,6.0,5,10,Machine Learning,Other,Good,Placed,None
+S1115,College C,ECE,8.68,0,0,C++,Female,Average,Placed,Amazon
+S1116,College C,Electrical,6.05,5,4,Data Science,Other,Excellent,Placed,Infosys
+S1117,College D,Civil,9.26,5,8,Python,Male,Excellent,Not Placed,None
+S1118,College C,IT,5.24,3,9,C++,Other,Poor,Not Placed,None
+S1119,College A,ECE,6.35,1,3,Python,Female,Excellent,Placed,Google
+S1120,College A,ECE,9.81,2,10,Java,Male,Average,Placed,Wipro
+S1121,College A,Mechanical,9.6,4,4,Java,Female,Excellent,Placed,Amazon
+S1122,College C,Electrical,8.98,5,9,C++,Female,Average,Placed,TCS
+S1123,College B,CSE,9.13,1,5,C++,Other,Poor,Placed,Amazon
+S1124,College C,Electrical,8.32,3,0,Machine Learning,Male,Excellent,Placed,Infosys
+S1125,College E,CSE,7.54,2,4,Java,Male,Poor,Placed,Amazon
+S1126,College E,CSE,7.67,1,1,Data Science,Male,Good,Not Placed,None
+S1127,College A,Civil,8.63,3,7,Java,Male,Good,Not Placed,None
+S1128,College C,IT,5.62,2,3,Machine Learning,Male,Average,Not Placed,None
+S1129,College B,IT,6.95,4,0,None,Female,Excellent,Placed,Wipro
+S1130,College A,IT,5.81,2,2,Java,Male,Excellent,Not Placed,None
+S1131,College C,ECE,8.54,1,4,Java,Other,Excellent,Placed,TCS
+S1132,College A,Civil,5.33,2,0,C++,Female,Average,Not Placed,None
+S1133,College C,Mechanical,9.31,3,10,Data Science,Other,Poor,Not Placed,None
+S1134,College D,Civil,9.09,5,2,None,Other,Excellent,Not Placed,None
+S1135,College A,Mechanical,5.52,5,1,None,Male,Average,Placed,Amazon
+S1136,College C,CSE,6.05,4,2,SQL,Female,Average,Placed,Microsoft
+S1137,College C,IT,9.26,0,3,C++,Other,Excellent,Not Placed,None
+S1138,College E,CSE,7.9,1,5,Machine Learning,Female,Excellent,Not Placed,None
+S1139,College D,CSE,8.02,0,9,Python,Other,Good,Placed,Google
+S1140,College B,CSE,8.8,1,2,Machine Learning,Female,Poor,Not Placed,None
+S1141,College A,Electrical,6.46,5,9,None,Female,Poor,Placed,None
+S1142,College E,IT,6.24,3,1,Java,Other,Poor,Placed,Wipro
+S1143,College C,Electrical,9.75,5,7,Machine Learning,Other,Good,Placed,TCS
+S1144,College D,Electrical,8.31,0,0,Data Science,Other,Poor,Not Placed,None
+S1145,College C,Mechanical,5.16,3,3,Java,Female,Average,Placed,TCS
+S1146,College B,Civil,5.25,2,0,Machine Learning,Other,Average,Placed,Wipro
+S1147,College B,Electrical,7.36,4,2,Data Science,Other,Good,Not Placed,None
+S1148,College B,ECE,6.44,4,5,None,Male,Poor,Not Placed,None
+S1149,College B,Electrical,5.1,0,5,Data Science,Other,Poor,Not Placed,None
+S1150,College D,Civil,9.71,3,2,Machine Learning,Other,Average,Not Placed,None
+S1151,College A,Civil,5.29,1,0,Python,Female,Good,Placed,Google
+S1152,College B,Mechanical,7.33,5,7,Python,Male,Poor,Placed,Infosys
+S1153,College A,Electrical,7.99,4,4,SQL,Male,Average,Not Placed,None
+S1154,College B,ECE,8.96,3,0,None,Other,Average,Not Placed,None
+S1155,College A,ECE,7.46,0,7,C++,Female,Average,Not Placed,None
+S1156,College B,IT,7.41,0,3,SQL,Other,Average,Placed,TCS
+S1157,College A,ECE,6.85,0,8,Java,Other,Average,Not Placed,None
+S1158,College A,ECE,8.83,4,5,SQL,Other,Excellent,Not Placed,None
+S1159,College B,Mechanical,5.52,2,4,Data Science,Other,Good,Placed,None
+S1160,College B,Mechanical,7.21,2,6,Data Science,Female,Average,Not Placed,None
+S1161,College B,Civil,9.08,2,1,SQL,Male,Poor,Placed,Infosys
+S1162,College E,Electrical,9.81,2,4,Java,Male,Poor,Placed,None
+S1163,College A,IT,8.5,1,7,Machine Learning,Male,Average,Not Placed,None
+S1164,College E,Electrical,5.31,5,3,SQL,Female,Poor,Placed,Google
+S1165,College E,CSE,6.51,4,0,Machine Learning,Male,Excellent,Not Placed,None
+S1166,College E,CSE,5.3,1,2,Machine Learning,Other,Poor,Not Placed,None
+S1167,College B,Electrical,7.01,1,1,Java,Male,Excellent,Not Placed,None
+S1168,College D,Electrical,8.84,2,4,C++,Other,Good,Not Placed,None
+S1169,College D,CSE,8.8,5,6,SQL,Male,Average,Placed,Amazon
+S1170,College D,CSE,9.96,2,4,Data Science,Female,Poor,Not Placed,None
+S1171,College E,Electrical,8.31,5,4,Data Science,Female,Good,Placed,Wipro
+S1172,College E,Mechanical,7.53,0,3,C++,Female,Good,Placed,Microsoft
+S1173,College B,Mechanical,6.94,4,7,Python,Female,Excellent,Not Placed,None
+S1174,College E,IT,6.19,5,4,None,Female,Excellent,Placed,Amazon
+S1175,College D,CSE,7.49,0,0,Python,Other,Poor,Not Placed,None
+S1176,College A,CSE,7.41,4,3,SQL,Other,Average,Not Placed,None
+S1177,College C,IT,8.14,0,4,Java,Other,Good,Placed,Google
+S1178,College D,Mechanical,7.93,0,2,Machine Learning,Male,Good,Placed,Google
+S1179,College C,ECE,9.97,4,4,C++,Male,Average,Placed,TCS
+S1180,College B,Civil,6.19,3,0,None,Female,Average,Placed,Microsoft
+S1181,College C,CSE,9.6,5,0,Data Science,Female,Good,Not Placed,None
+S1182,College A,Civil,9.78,2,1,Data Science,Male,Average,Not Placed,None
+S1183,College E,Civil,6.92,2,10,Java,Female,Good,Placed,Wipro
+S1184,College E,Electrical,6.49,3,8,Machine Learning,Other,Average,Not Placed,None
+S1185,College A,Civil,9.32,5,7,Python,Male,Good,Placed,Microsoft
+S1186,College C,IT,6.73,4,8,C++,Other,Good,Not Placed,None
+S1187,College A,ECE,5.45,5,0,Data Science,Female,Average,Not Placed,None
+S1188,College C,CSE,6.97,1,10,Data Science,Other,Average,Placed,None
+S1189,College C,Civil,7.29,5,9,C++,Female,Average,Not Placed,None
+S1190,College E,CSE,9.52,3,10,SQL,Female,Good,Not Placed,None
+S1191,College A,Mechanical,6.76,3,8,Machine Learning,Male,Average,Placed,Amazon
+S1192,College A,Electrical,5.83,3,3,C++,Other,Average,Not Placed,None
+S1193,College C,ECE,8.65,3,10,SQL,Female,Good,Not Placed,None
+S1194,College E,ECE,7.61,1,1,Java,Male,Average,Not Placed,None
+S1195,College E,ECE,9.68,3,1,Data Science,Female,Excellent,Placed,None
+S1196,College A,Electrical,5.68,1,3,Machine Learning,Male,Excellent,Placed,Infosys
+S1197,College C,ECE,6.91,2,4,SQL,Female,Excellent,Not Placed,None
+S1198,College C,Mechanical,5.92,3,6,Python,Female,Average,Not Placed,None
+S1199,College D,Civil,5.24,0,8,Data Science,Female,Excellent,Placed,TCS
+S1200,College C,ECE,7.81,4,5,Data Science,Other,Excellent,Not Placed,None
+S1201,College C,ECE,9.56,5,10,Python,Other,Poor,Not Placed,None
+S1202,College E,Electrical,7.72,3,9,SQL,Other,Poor,Not Placed,None
+S1203,College D,ECE,7.47,4,7,None,Other,Average,Not Placed,None
+S1204,College D,CSE,7.6,4,1,SQL,Female,Average,Not Placed,None
+S1205,College C,CSE,8.67,4,3,None,Female,Poor,Not Placed,None
+S1206,College A,Civil,8.77,0,9,Python,Other,Average,Not Placed,None
+S1207,College E,ECE,8.09,3,10,None,Other,Good,Not Placed,None
+S1208,College A,Mechanical,6.21,5,2,None,Other,Excellent,Placed,Infosys
+S1209,College B,Mechanical,9.18,1,2,C++,Female,Excellent,Placed,None
+S1210,College E,ECE,7.07,4,5,Machine Learning,Other,Poor,Not Placed,None
+S1211,College E,CSE,7.58,0,10,None,Female,Average,Not Placed,None
+S1212,College A,Electrical,8.15,0,3,None,Other,Average,Not Placed,None
+S1213,College B,Mechanical,8.61,1,6,C++,Male,Average,Placed,Infosys
+S1214,College B,Mechanical,9.38,3,2,SQL,Female,Poor,Not Placed,None
+S1215,College D,Electrical,5.83,3,7,C++,Male,Excellent,Placed,Microsoft
+S1216,College C,ECE,5.62,5,7,None,Female,Poor,Placed,Infosys
+S1217,College B,Electrical,9.9,1,5,C++,Other,Average,Placed,Wipro
+S1218,College B,ECE,8.62,3,5,Java,Male,Poor,Placed,Wipro
+S1219,College B,Electrical,8.05,5,0,Python,Other,Poor,Not Placed,None
+S1220,College E,ECE,7.76,1,4,Python,Male,Excellent,Not Placed,None
+S1221,College A,Mechanical,6.93,5,1,Python,Female,Average,Placed,Infosys
+S1222,College C,IT,5.23,3,4,Python,Male,Excellent,Not Placed,None
+S1223,College A,Mechanical,9.22,3,1,Machine Learning,Female,Average,Not Placed,None
+S1224,College D,Civil,7.1,3,0,C++,Female,Poor,Not Placed,None
+S1225,College A,ECE,5.55,2,1,Machine Learning,Male,Average,Placed,Google
+S1226,College D,Civil,8.25,5,6,SQL,Male,Average,Placed,Google
+S1227,College B,ECE,5.95,2,7,Python,Other,Good,Placed,Amazon
+S1228,College E,Mechanical,8.77,3,9,Machine Learning,Other,Good,Not Placed,None
+S1229,College B,ECE,5.44,4,9,Python,Male,Poor,Not Placed,None
+S1230,College D,Mechanical,7.92,3,2,Data Science,Other,Average,Not Placed,None
+S1231,College C,Civil,6.38,4,1,Data Science,Female,Excellent,Not Placed,None
+S1232,College C,Civil,7.21,3,5,Data Science,Female,Excellent,Not Placed,None
+S1233,College A,ECE,6.82,4,1,None,Other,Good,Not Placed,None
+S1234,College C,IT,5.91,1,2,SQL,Other,Average,Placed,Microsoft
+S1235,College B,ECE,8.56,0,1,Python,Other,Average,Placed,Wipro
+S1236,College A,Electrical,6.75,2,2,Machine Learning,Other,Average,Placed,Infosys
+S1237,College B,CSE,9.4,3,4,None,Male,Excellent,Placed,Microsoft
+S1238,College E,CSE,5.97,5,6,Machine Learning,Other,Average,Placed,TCS
+S1239,College D,Civil,7.51,2,9,C++,Male,Average,Not Placed,None
+S1240,College E,IT,9.72,5,8,SQL,Female,Average,Placed,Google
+S1241,College E,ECE,9.23,5,6,Machine Learning,Other,Poor,Not Placed,None
+S1242,College B,Mechanical,9.59,3,8,Machine Learning,Female,Average,Placed,Microsoft
+S1243,College A,IT,9.93,0,8,None,Male,Poor,Placed,Microsoft
+S1244,College B,IT,5.27,4,9,Python,Female,Poor,Placed,Wipro
+S1245,College C,Civil,7.36,2,2,C++,Male,Average,Not Placed,None
+S1246,College C,IT,7.95,0,2,Machine Learning,Female,Good,Placed,Microsoft
+S1247,College E,Electrical,5.8,4,2,Python,Male,Good,Placed,TCS
+S1248,College D,Mechanical,7.28,0,6,Java,Female,Average,Placed,Google
+S1249,College D,Civil,8.75,4,1,Python,Other,Good,Not Placed,None
+S1250,College E,IT,8.4,5,4,Data Science,Other,Poor,Placed,Google
+S1251,College C,Mechanical,8.86,4,9,SQL,Male,Average,Placed,Infosys
+S1252,College D,IT,9.48,3,10,C++,Female,Average,Not Placed,None
+S1253,College A,IT,6.38,3,6,C++,Other,Excellent,Not Placed,None
+S1254,College A,CSE,7.97,2,9,None,Other,Excellent,Placed,Microsoft
+S1255,College E,CSE,7.28,5,4,SQL,Male,Poor,Not Placed,None
+S1256,College A,IT,9.02,0,9,Java,Other,Good,Not Placed,None
+S1257,College A,Civil,5.4,2,10,SQL,Male,Poor,Placed,Amazon
+S1258,College A,Electrical,8.8,2,8,Python,Other,Poor,Placed,Google
+S1259,College B,ECE,7.32,3,4,Data Science,Male,Good,Not Placed,None
+S1260,College A,Electrical,8.7,0,3,Machine Learning,Male,Excellent,Placed,Amazon
+S1261,College E,Mechanical,5.59,0,8,Data Science,Other,Poor,Placed,Infosys
+S1262,College C,Mechanical,9.85,4,4,None,Male,Poor,Placed,None
+S1263,College A,ECE,7.42,3,2,Python,Male,Average,Placed,Google
+S1264,College E,IT,5.59,2,4,Machine Learning,Female,Excellent,Not Placed,None
+S1265,College A,Civil,6.36,2,3,Data Science,Male,Average,Not Placed,None
+S1266,College C,IT,9.91,2,0,Java,Male,Average,Placed,Infosys
+S1267,College B,CSE,9.7,1,9,Java,Male,Average,Placed,TCS
+S1268,College B,Mechanical,8.04,5,7,Data Science,Female,Average,Not Placed,None
+S1269,College B,CSE,8.51,5,2,C++,Other,Good,Not Placed,None
+S1270,College E,ECE,8.11,3,2,C++,Female,Average,Not Placed,None
+S1271,College D,Electrical,7.91,4,6,Java,Male,Excellent,Not Placed,None
+S1272,College D,Mechanical,5.86,0,7,C++,Female,Average,Placed,Wipro
+S1273,College A,Civil,8.45,3,3,Data Science,Female,Good,Not Placed,None
+S1274,College B,Electrical,6.56,5,10,Data Science,Other,Poor,Not Placed,None
+S1275,College B,Mechanical,7.67,5,8,Java,Female,Poor,Not Placed,None
+S1276,College B,Civil,5.17,4,10,Python,Female,Excellent,Placed,Google
+S1277,College E,Mechanical,9.26,2,5,Java,Male,Good,Placed,TCS
+S1278,College B,ECE,5.69,4,9,Python,Male,Excellent,Placed,None
+S1279,College C,IT,8.23,5,5,Python,Other,Poor,Placed,Google
+S1280,College D,Mechanical,9.11,3,9,None,Male,Poor,Not Placed,None
+S1281,College B,CSE,9.95,5,5,Python,Other,Excellent,Placed,TCS
+S1282,College E,ECE,5.65,3,5,Machine Learning,Other,Excellent,Placed,Google
+S1283,College A,Civil,6.9,5,6,Data Science,Male,Good,Placed,Google
+S1284,College C,CSE,8.29,5,8,Machine Learning,Male,Poor,Not Placed,None
+S1285,College D,ECE,9.75,1,8,Java,Other,Poor,Not Placed,None
+S1286,College D,Mechanical,8.04,5,2,Data Science,Male,Average,Not Placed,None
+S1287,College C,Electrical,7.03,4,1,SQL,Female,Poor,Placed,Infosys
+S1288,College E,IT,7.19,1,10,C++,Other,Excellent,Not Placed,None
+S1289,College E,Mechanical,9.3,4,2,Machine Learning,Other,Good,Not Placed,None
+S1290,College A,Civil,6.56,1,6,None,Other,Good,Placed,Microsoft
+S1291,College A,Civil,9.06,2,10,Machine Learning,Female,Average,Not Placed,None
+S1292,College B,IT,9.67,2,6,SQL,Other,Excellent,Placed,Wipro
+S1293,College E,Mechanical,7.11,2,1,Java,Female,Good,Not Placed,None
+S1294,College C,CSE,7.68,2,7,None,Other,Good,Not Placed,None
+S1295,College B,Electrical,8.73,4,10,C++,Female,Good,Placed,None
+S1296,College A,CSE,6.83,3,5,SQL,Other,Poor,Placed,Wipro
+S1297,College C,ECE,7.7,5,2,SQL,Female,Good,Placed,TCS
+S1298,College B,Mechanical,5.79,3,3,Python,Male,Poor,Not Placed,None
+S1299,College B,Mechanical,8.34,4,4,Java,Female,Good,Not Placed,None
+S1300,College B,Mechanical,6.93,0,9,C++,Other,Good,Placed,Infosys
+S1301,College E,CSE,7.84,0,9,Machine Learning,Female,Poor,Placed,Infosys
+S1302,College D,ECE,5.01,3,10,Machine Learning,Other,Good,Placed,TCS
+S1303,College D,ECE,7.34,2,4,None,Other,Average,Placed,Microsoft
+S1304,College C,Mechanical,8.37,2,2,None,Other,Excellent,Not Placed,None
+S1305,College A,CSE,5.42,3,5,Data Science,Male,Average,Not Placed,None
+S1306,College A,IT,7.42,4,8,Python,Male,Poor,Not Placed,None
+S1307,College A,Civil,9.83,3,0,None,Other,Good,Placed,Infosys
+S1308,College D,CSE,8.19,4,7,Python,Male,Poor,Not Placed,None
+S1309,College A,Mechanical,5.47,2,7,None,Male,Average,Placed,Wipro
+S1310,College A,Mechanical,9.06,3,6,Python,Male,Excellent,Placed,TCS
+S1311,College E,Civil,5.35,0,8,Python,Other,Excellent,Not Placed,None
+S1312,College D,ECE,5.27,5,8,None,Other,Good,Placed,Amazon
+S1313,College A,IT,5.69,0,7,SQL,Female,Excellent,Placed,Microsoft
+S1314,College C,IT,8.79,2,3,Machine Learning,Other,Excellent,Placed,Google
+S1315,College D,CSE,8.5,0,2,Machine Learning,Female,Excellent,Not Placed,None
+S1316,College D,IT,5.86,0,0,SQL,Other,Poor,Placed,Microsoft
+S1317,College C,Civil,7.7,1,8,Java,Other,Excellent,Placed,TCS
+S1318,College B,Civil,6.62,4,8,None,Other,Poor,Placed,None
+S1319,College C,ECE,5.58,2,2,C++,Male,Poor,Placed,TCS
+S1320,College D,IT,8.06,1,2,Python,Female,Poor,Placed,Google
+S1321,College B,ECE,6.23,5,4,Machine Learning,Male,Poor,Not Placed,None
+S1322,College C,Civil,9.23,5,2,Java,Male,Excellent,Not Placed,None
+S1323,College D,Electrical,6.65,1,3,C++,Male,Good,Placed,None
+S1324,College A,Electrical,8.49,0,10,None,Other,Average,Placed,TCS
+S1325,College E,Mechanical,6.62,3,8,None,Male,Poor,Not Placed,None
+S1326,College A,Electrical,7.42,1,2,SQL,Other,Poor,Not Placed,None
+S1327,College A,IT,9.01,1,4,Machine Learning,Female,Good,Placed,Infosys
+S1328,College D,CSE,5.76,2,7,Data Science,Female,Poor,Not Placed,None
+S1329,College B,Mechanical,5.07,0,7,Java,Other,Average,Not Placed,None
+S1330,College E,Civil,7.98,1,1,SQL,Female,Excellent,Not Placed,None
+S1331,College C,IT,7.3,2,9,Python,Female,Average,Not Placed,None
+S1332,College A,ECE,6.34,5,10,Machine Learning,Male,Excellent,Not Placed,None
+S1333,College A,Mechanical,7.65,1,4,Python,Female,Excellent,Placed,Microsoft
+S1334,College B,Mechanical,8.26,5,3,Python,Male,Excellent,Not Placed,None
+S1335,College C,Civil,7.11,1,4,C++,Male,Poor,Placed,Google
+S1336,College C,Electrical,6.7,2,0,C++,Other,Poor,Placed,Amazon
+S1337,College D,ECE,9.23,0,4,None,Other,Average,Placed,Amazon
+S1338,College A,IT,5.38,0,6,Java,Other,Poor,Placed,Microsoft
+S1339,College C,CSE,8.76,3,1,SQL,Female,Good,Placed,TCS
+S1340,College A,IT,9.21,4,6,Python,Male,Poor,Placed,Amazon
+S1341,College E,CSE,8.42,1,4,Python,Female,Good,Not Placed,None
+S1342,College B,Civil,7.91,4,0,C++,Other,Poor,Not Placed,None
+S1343,College E,Electrical,6.66,3,0,Python,Other,Good,Placed,Google
+S1344,College E,Mechanical,8.0,4,0,Data Science,Female,Poor,Placed,Amazon
+S1345,College C,CSE,7.0,1,9,Data Science,Other,Poor,Placed,Amazon
+S1346,College D,Mechanical,7.58,5,7,Machine Learning,Female,Good,Placed,Google
+S1347,College B,CSE,7.22,0,4,Java,Other,Poor,Placed,Google
+S1348,College B,ECE,6.56,3,4,Machine Learning,Male,Poor,Not Placed,None
+S1349,College D,ECE,8.3,2,5,Machine Learning,Female,Average,Placed,Google
+S1350,College A,Mechanical,7.45,3,1,C++,Female,Average,Not Placed,None
+S1351,College A,ECE,8.99,0,3,Java,Other,Excellent,Not Placed,None
+S1352,College A,Mechanical,5.04,1,10,SQL,Male,Average,Not Placed,None
+S1353,College E,CSE,5.49,2,1,SQL,Female,Good,Placed,None
+S1354,College C,Mechanical,8.65,5,0,Data Science,Other,Good,Placed,Google
+S1355,College C,Electrical,7.86,3,4,Python,Other,Poor,Placed,TCS
+S1356,College C,IT,9.94,3,7,None,Female,Average,Not Placed,None
+S1357,College B,Electrical,5.64,3,2,Data Science,Male,Poor,Placed,None
+S1358,College C,Civil,8.27,4,7,SQL,Female,Average,Not Placed,None
+S1359,College A,Electrical,9.2,4,10,Data Science,Female,Good,Placed,None
+S1360,College B,Mechanical,8.13,5,1,C++,Other,Poor,Not Placed,None
+S1361,College E,ECE,6.66,1,7,C++,Male,Average,Not Placed,None
+S1362,College D,ECE,5.19,2,10,Data Science,Male,Good,Not Placed,None
+S1363,College B,Electrical,7.94,5,5,Data Science,Male,Average,Placed,TCS
+S1364,College C,IT,7.78,4,6,Python,Female,Poor,Placed,Wipro
+S1365,College D,Electrical,8.05,2,2,Machine Learning,Male,Poor,Not Placed,None
+S1366,College D,Electrical,6.08,4,7,None,Female,Poor,Placed,TCS
+S1367,College D,Civil,5.12,2,1,Machine Learning,Female,Average,Not Placed,None
+S1368,College E,IT,9.05,1,1,Python,Male,Excellent,Placed,None
+S1369,College D,ECE,7.59,1,3,C++,Other,Good,Placed,Amazon
+S1370,College A,Mechanical,6.07,0,8,C++,Female,Average,Not Placed,None
+S1371,College E,ECE,6.05,5,7,Data Science,Female,Poor,Not Placed,None
+S1372,College C,Mechanical,8.95,0,3,None,Female,Average,Not Placed,None
+S1373,College E,IT,7.53,4,6,Python,Male,Poor,Not Placed,None
+S1374,College B,Mechanical,9.24,1,1,Java,Other,Poor,Not Placed,None
+S1375,College D,Mechanical,5.65,4,7,Machine Learning,Female,Average,Not Placed,None
+S1376,College C,CSE,9.46,5,9,Python,Female,Average,Placed,Amazon
+S1377,College C,CSE,7.62,2,2,None,Female,Excellent,Placed,Google
+S1378,College C,Civil,9.79,2,9,Python,Female,Average,Placed,Wipro
+S1379,College D,IT,5.86,3,7,None,Male,Average,Not Placed,None
+S1380,College E,Civil,9.6,2,10,Java,Other,Poor,Not Placed,None
+S1381,College B,Mechanical,5.73,1,8,Machine Learning,Female,Poor,Placed,Google
+S1382,College B,CSE,9.61,1,10,C++,Other,Average,Not Placed,None
+S1383,College A,ECE,6.83,2,9,Data Science,Male,Poor,Not Placed,None
+S1384,College A,Electrical,9.29,1,3,SQL,Female,Excellent,Not Placed,None
+S1385,College D,Mechanical,8.84,4,8,Machine Learning,Male,Excellent,Placed,Amazon
+S1386,College A,CSE,9.28,0,8,SQL,Other,Poor,Not Placed,None
+S1387,College C,ECE,8.1,4,1,C++,Female,Average,Placed,TCS
+S1388,College A,IT,5.35,2,2,Data Science,Female,Excellent,Not Placed,None
+S1389,College B,Electrical,5.87,1,2,Data Science,Other,Average,Placed,Microsoft
+S1390,College B,IT,5.94,1,10,Java,Male,Excellent,Placed,TCS
+S1391,College B,CSE,7.05,5,1,SQL,Male,Good,Placed,Wipro
+S1392,College A,CSE,8.59,2,7,C++,Male,Good,Placed,TCS
+S1393,College A,Civil,5.86,5,8,None,Female,Poor,Placed,None
+S1394,College E,IT,6.14,2,9,Python,Female,Average,Placed,TCS
+S1395,College C,Civil,9.16,2,3,None,Other,Poor,Placed,Microsoft
+S1396,College E,ECE,8.93,1,9,None,Female,Poor,Placed,Infosys
+S1397,College C,Electrical,6.97,5,5,Data Science,Male,Poor,Not Placed,None
+S1398,College A,Civil,6.23,4,6,Python,Other,Average,Not Placed,None
+S1399,College B,CSE,6.4,2,8,Machine Learning,Other,Average,Placed,TCS
+S1400,College A,IT,8.35,4,7,None,Female,Poor,Placed,TCS
+S1401,College C,Civil,9.29,1,0,Data Science,Other,Excellent,Placed,Wipro
+S1402,College C,Civil,9.43,3,4,None,Female,Excellent,Not Placed,None
+S1403,College D,Mechanical,9.09,0,0,SQL,Other,Poor,Not Placed,None
+S1404,College B,Electrical,9.82,2,9,C++,Other,Poor,Not Placed,None
+S1405,College A,CSE,8.36,3,6,Java,Male,Poor,Not Placed,None
+S1406,College E,CSE,8.36,5,5,Data Science,Female,Good,Not Placed,None
+S1407,College A,CSE,9.76,4,10,None,Male,Poor,Not Placed,None
+S1408,College A,IT,7.25,0,0,Data Science,Female,Average,Placed,None
+S1409,College E,ECE,9.94,2,10,C++,Male,Good,Placed,Microsoft
+S1410,College B,CSE,6.7,1,3,Data Science,Other,Average,Placed,Microsoft
+S1411,College D,Electrical,8.21,5,5,Python,Other,Average,Not Placed,None
+S1412,College E,Mechanical,7.25,5,8,Java,Male,Excellent,Placed,Microsoft
+S1413,College A,CSE,5.57,0,10,SQL,Female,Excellent,Not Placed,None
+S1414,College B,ECE,8.83,0,3,C++,Male,Excellent,Placed,Infosys
+S1415,College E,ECE,8.15,3,0,Data Science,Female,Excellent,Not Placed,None
+S1416,College C,IT,9.27,5,7,Machine Learning,Other,Good,Not Placed,None
+S1417,College D,Electrical,8.17,4,2,Python,Other,Poor,Placed,Infosys
+S1418,College C,IT,5.53,0,7,SQL,Male,Excellent,Placed,TCS
+S1419,College A,Mechanical,8.56,5,9,Python,Male,Poor,Placed,Amazon
+S1420,College E,IT,8.46,0,8,None,Male,Poor,Placed,TCS
+S1421,College A,Mechanical,9.81,4,9,Java,Male,Average,Placed,Wipro
+S1422,College C,IT,6.33,0,9,C++,Other,Poor,Placed,Google
+S1423,College A,Mechanical,9.94,2,1,Machine Learning,Male,Excellent,Not Placed,None
+S1424,College E,IT,9.65,5,8,SQL,Female,Good,Placed,TCS
+S1425,College E,Mechanical,8.88,5,5,SQL,Female,Average,Not Placed,None
+S1426,College C,CSE,8.97,4,0,Python,Other,Average,Placed,Amazon
+S1427,College C,CSE,8.64,2,3,SQL,Female,Poor,Not Placed,None
+S1428,College E,Mechanical,6.35,5,4,Java,Other,Good,Placed,Infosys
+S1429,College B,Mechanical,7.28,1,6,C++,Male,Poor,Placed,TCS
+S1430,College E,Civil,8.81,4,6,Data Science,Other,Excellent,Not Placed,None
+S1431,College D,Civil,6.6,5,2,Data Science,Other,Good,Not Placed,None
+S1432,College E,Electrical,6.84,0,5,Data Science,Other,Good,Not Placed,None
+S1433,College E,Civil,8.1,5,0,Machine Learning,Other,Good,Placed,Microsoft
+S1434,College E,Electrical,7.26,5,8,Java,Male,Average,Not Placed,None
+S1435,College A,Electrical,6.33,4,0,Python,Male,Good,Not Placed,None
+S1436,College B,IT,9.47,0,7,Java,Other,Average,Placed,Wipro
+S1437,College B,IT,7.87,1,1,None,Male,Average,Not Placed,None
+S1438,College C,ECE,8.88,4,6,C++,Female,Excellent,Placed,Amazon
+S1439,College A,IT,9.04,0,5,Python,Female,Excellent,Not Placed,None
+S1440,College C,Civil,6.83,3,8,Python,Male,Average,Not Placed,None
+S1441,College B,CSE,6.71,3,5,Machine Learning,Other,Average,Not Placed,None
+S1442,College A,Electrical,9.45,3,9,C++,Male,Good,Not Placed,None
+S1443,College B,ECE,8.57,2,6,Python,Female,Poor,Placed,None
+S1444,College B,Electrical,5.48,1,7,C++,Female,Excellent,Not Placed,None
+S1445,College B,Electrical,6.99,3,5,Java,Other,Average,Not Placed,None
+S1446,College B,Mechanical,7.21,0,4,None,Other,Average,Not Placed,None
+S1447,College A,Mechanical,9.69,5,0,Data Science,Female,Excellent,Not Placed,None
+S1448,College E,Mechanical,7.89,0,1,SQL,Female,Poor,Placed,Google
+S1449,College B,Mechanical,5.66,5,5,Python,Other,Excellent,Placed,Amazon
+S1450,College C,Mechanical,6.71,2,1,Data Science,Male,Average,Placed,Amazon
+S1451,College A,Mechanical,6.25,3,8,None,Other,Good,Placed,Google
+S1452,College A,CSE,8.5,3,4,Machine Learning,Other,Excellent,Placed,TCS
+S1453,College A,ECE,6.38,1,4,None,Other,Poor,Not Placed,None
+S1454,College A,Mechanical,6.04,3,0,None,Male,Excellent,Not Placed,None
+S1455,College B,Mechanical,9.28,5,7,Python,Other,Excellent,Not Placed,None
+S1456,College D,ECE,8.99,0,5,Data Science,Male,Good,Not Placed,None
+S1457,College B,Electrical,5.38,4,9,Data Science,Other,Good,Placed,Wipro
+S1458,College C,Mechanical,5.61,2,5,Python,Male,Excellent,Not Placed,None
+S1459,College E,Civil,7.24,2,7,Python,Male,Excellent,Not Placed,None
+S1460,College C,Electrical,6.69,2,1,SQL,Male,Average,Not Placed,None
+S1461,College C,IT,9.01,2,6,Python,Other,Average,Placed,TCS
+S1462,College D,Civil,6.29,5,9,Machine Learning,Male,Excellent,Placed,Wipro
+S1463,College D,Electrical,9.85,3,9,Data Science,Other,Average,Not Placed,None
+S1464,College B,IT,8.05,1,4,SQL,Female,Poor,Not Placed,None
+S1465,College B,Civil,9.66,4,9,SQL,Other,Excellent,Not Placed,None
+S1466,College D,Electrical,5.22,1,3,Data Science,Male,Average,Not Placed,None
+S1467,College B,Mechanical,5.07,5,1,Machine Learning,Other,Good,Placed,Amazon
+S1468,College B,Mechanical,9.4,1,3,Java,Male,Poor,Not Placed,None
+S1469,College D,ECE,6.09,4,2,C++,Other,Good,Not Placed,None
+S1470,College E,CSE,6.57,1,7,Data Science,Other,Good,Not Placed,None
+S1471,College E,IT,5.26,0,10,C++,Male,Average,Not Placed,None
+S1472,College D,IT,9.95,1,4,None,Female,Average,Placed,Microsoft
+S1473,College A,Mechanical,8.97,4,2,Machine Learning,Other,Good,Not Placed,None
+S1474,College B,Mechanical,7.65,4,2,Data Science,Other,Average,Not Placed,None
+S1475,College E,IT,7.68,4,9,Machine Learning,Other,Average,Not Placed,None
+S1476,College B,Civil,5.28,5,6,C++,Other,Poor,Not Placed,None
+S1477,College B,Electrical,9.53,5,4,Machine Learning,Female,Excellent,Placed,None
+S1478,College B,ECE,6.67,2,1,Machine Learning,Male,Poor,Not Placed,None
+S1479,College D,Mechanical,6.68,2,8,Data Science,Female,Excellent,Not Placed,None
+S1480,College B,Electrical,5.57,1,7,Python,Other,Poor,Not Placed,None
+S1481,College B,IT,9.62,0,4,SQL,Other,Average,Not Placed,None
+S1482,College A,ECE,6.63,1,10,Data Science,Female,Good,Not Placed,None
+S1483,College E,IT,6.67,5,1,None,Male,Poor,Placed,Infosys
+S1484,College A,Electrical,8.6,3,3,Java,Other,Good,Not Placed,None
+S1485,College C,Electrical,9.51,3,2,SQL,Male,Excellent,Not Placed,None
+S1486,College B,Electrical,9.84,4,6,None,Male,Good,Placed,None
+S1487,College C,Electrical,8.26,0,0,Python,Female,Excellent,Placed,Microsoft
+S1488,College B,CSE,6.68,4,9,Data Science,Male,Average,Not Placed,None
+S1489,College D,Civil,8.17,3,0,C++,Male,Good,Not Placed,None
+S1490,College C,ECE,7.59,3,7,Data Science,Other,Good,Not Placed,None
+S1491,College A,Electrical,8.54,5,0,None,Female,Average,Placed,Infosys
+S1492,College E,ECE,6.73,4,3,Machine Learning,Female,Average,Placed,Amazon
+S1493,College E,Mechanical,5.93,3,6,Data Science,Other,Excellent,Placed,Google
+S1494,College E,Mechanical,7.18,2,10,Java,Male,Average,Not Placed,None
+S1495,College D,Mechanical,5.44,0,1,Python,Male,Poor,Placed,Microsoft
+S1496,College E,ECE,5.46,4,6,Python,Male,Excellent,Not Placed,None
+S1497,College A,IT,9.85,3,9,SQL,Male,Poor,Placed,TCS
+S1498,College D,ECE,7.33,2,3,Java,Female,Average,Placed,Google
+S1499,College D,Electrical,9.72,0,3,Data Science,Female,Excellent,Placed,Infosys
+S1500,College B,Electrical,5.41,3,2,Java,Female,Excellent,Placed,Infosys
+S1501,College A,IT,8.76,3,2,C++,Other,Average,Placed,Microsoft
+S1502,College D,Electrical,7.71,2,5,Python,Female,Average,Placed,Amazon
+S1503,College B,Civil,8.24,3,8,Machine Learning,Male,Poor,Not Placed,None
+S1504,College C,Mechanical,7.81,3,9,SQL,Female,Average,Placed,Google
+S1505,College D,Civil,9.66,4,6,None,Female,Poor,Not Placed,None
+S1506,College E,Mechanical,6.06,3,3,Java,Female,Average,Not Placed,None
+S1507,College A,Electrical,8.54,3,8,Data Science,Female,Excellent,Not Placed,None
+S1508,College A,Electrical,8.06,0,1,Data Science,Female,Average,Placed,None
+S1509,College D,Civil,6.27,3,8,Data Science,Female,Average,Not Placed,None
+S1510,College D,ECE,7.05,4,8,Data Science,Other,Excellent,Not Placed,None
+S1511,College B,IT,9.56,2,8,Machine Learning,Male,Average,Not Placed,None
+S1512,College E,ECE,5.01,5,2,Python,Male,Good,Not Placed,None
+S1513,College B,CSE,8.02,1,3,Python,Female,Good,Not Placed,None
+S1514,College C,Electrical,9.96,5,9,Data Science,Male,Good,Not Placed,None
+S1515,College B,CSE,5.79,4,6,C++,Male,Good,Placed,Microsoft
+S1516,College C,CSE,7.6,3,4,C++,Female,Average,Placed,TCS
+S1517,College D,ECE,7.1,4,9,Data Science,Other,Excellent,Placed,Amazon
+S1518,College A,Mechanical,7.06,2,3,Machine Learning,Male,Average,Not Placed,None
+S1519,College E,CSE,6.89,4,6,SQL,Male,Average,Not Placed,None
+S1520,College E,ECE,9.21,1,8,Java,Female,Good,Not Placed,None
+S1521,College D,Civil,8.44,4,2,Data Science,Female,Poor,Placed,Microsoft
+S1522,College A,CSE,7.51,4,10,Data Science,Female,Average,Not Placed,None
+S1523,College B,Civil,7.66,3,8,Java,Other,Average,Placed,Microsoft
+S1524,College D,IT,5.02,1,2,C++,Other,Good,Not Placed,None
+S1525,College D,ECE,8.04,1,6,C++,Other,Average,Placed,Wipro
+S1526,College E,Civil,6.62,0,8,Machine Learning,Male,Good,Not Placed,None
+S1527,College D,CSE,5.52,0,3,Java,Female,Excellent,Placed,Microsoft
+S1528,College E,Civil,5.17,1,5,Java,Other,Average,Not Placed,None
+S1529,College E,Civil,7.56,0,6,Data Science,Other,Good,Not Placed,None
+S1530,College D,Civil,9.86,4,6,Data Science,Other,Good,Placed,Amazon
+S1531,College E,ECE,7.43,0,7,None,Male,Good,Placed,Google
+S1532,College D,IT,9.07,2,1,Python,Other,Good,Placed,Microsoft
+S1533,College C,CSE,8.4,3,0,Python,Other,Excellent,Not Placed,None
+S1534,College C,CSE,5.62,3,10,Python,Other,Poor,Placed,Amazon
+S1535,College B,IT,9.03,3,3,Python,Other,Poor,Not Placed,None
+S1536,College C,Mechanical,5.73,3,5,Data Science,Female,Poor,Not Placed,None
+S1537,College A,Mechanical,8.42,2,4,Data Science,Female,Poor,Placed,Google
+S1538,College D,CSE,6.15,1,8,Python,Other,Good,Not Placed,None
+S1539,College A,IT,6.79,1,2,SQL,Male,Excellent,Placed,Amazon
+S1540,College E,Electrical,7.58,3,9,Java,Other,Excellent,Placed,Google
+S1541,College B,CSE,5.24,5,2,Python,Other,Average,Placed,TCS
+S1542,College A,ECE,8.77,4,0,Machine Learning,Female,Good,Placed,Microsoft
+S1543,College A,Mechanical,7.27,4,5,Machine Learning,Female,Average,Not Placed,None
+S1544,College B,CSE,6.36,5,2,SQL,Other,Average,Placed,Google
+S1545,College A,Civil,9.03,4,7,C++,Other,Excellent,Not Placed,None
+S1546,College B,ECE,6.36,2,3,Machine Learning,Male,Poor,Not Placed,None
+S1547,College C,ECE,7.21,2,8,Data Science,Male,Excellent,Not Placed,None
+S1548,College B,Electrical,5.45,5,2,Data Science,Other,Average,Placed,TCS
+S1549,College A,CSE,7.29,1,4,Python,Other,Average,Placed,Amazon
+S1550,College A,Mechanical,8.82,1,7,Data Science,Other,Average,Placed,Google
+S1551,College D,Electrical,8.56,4,8,Java,Female,Excellent,Placed,TCS
+S1552,College A,Mechanical,7.19,5,6,SQL,Female,Average,Not Placed,None
+S1553,College B,IT,6.73,1,3,Data Science,Female,Good,Not Placed,None
+S1554,College D,Civil,9.27,0,2,Machine Learning,Other,Good,Placed,Wipro
+S1555,College C,Electrical,9.14,3,8,Java,Other,Excellent,Placed,None
+S1556,College E,Mechanical,5.83,3,5,None,Other,Excellent,Placed,Google
+S1557,College E,CSE,5.42,0,3,Data Science,Male,Good,Not Placed,None
+S1558,College B,Mechanical,6.86,3,2,None,Female,Poor,Placed,Wipro
+S1559,College B,CSE,6.93,0,8,C++,Male,Good,Not Placed,None
+S1560,College A,Mechanical,8.55,1,10,None,Female,Average,Not Placed,None
+S1561,College C,IT,9.91,2,5,SQL,Other,Good,Placed,Google
+S1562,College E,CSE,7.7,0,6,None,Other,Average,Placed,Microsoft
+S1563,College C,Electrical,8.32,2,6,None,Female,Poor,Not Placed,None
+S1564,College C,Civil,5.49,1,0,Machine Learning,Male,Average,Not Placed,None
+S1565,College C,Mechanical,5.01,2,0,C++,Female,Poor,Placed,Amazon
+S1566,College D,IT,8.17,2,8,SQL,Male,Excellent,Not Placed,None
+S1567,College E,Electrical,7.19,1,0,SQL,Other,Poor,Placed,Google
+S1568,College D,Civil,8.7,0,8,Data Science,Male,Good,Placed,None
+S1569,College D,IT,7.72,1,8,Java,Male,Average,Not Placed,None
+S1570,College B,IT,5.77,1,0,Machine Learning,Other,Poor,Not Placed,None
+S1571,College D,ECE,9.17,5,8,Data Science,Male,Average,Not Placed,None
+S1572,College B,Civil,8.97,0,5,Python,Male,Excellent,Not Placed,None
+S1573,College E,IT,9.55,1,10,Data Science,Female,Good,Placed,Wipro
+S1574,College B,Mechanical,6.09,4,4,C++,Female,Good,Not Placed,None
+S1575,College B,Electrical,6.27,4,8,Machine Learning,Female,Average,Placed,Microsoft
+S1576,College E,Mechanical,9.75,1,4,SQL,Female,Good,Not Placed,None
+S1577,College D,Mechanical,9.01,0,6,C++,Male,Average,Placed,None
+S1578,College A,CSE,8.91,1,3,Machine Learning,Male,Average,Placed,Google
+S1579,College D,IT,5.31,0,0,Java,Male,Excellent,Not Placed,None
+S1580,College C,IT,8.4,1,8,Java,Other,Good,Placed,Microsoft
+S1581,College A,Mechanical,6.22,3,3,None,Male,Poor,Not Placed,None
+S1582,College A,ECE,5.31,5,1,None,Male,Average,Placed,None
+S1583,College B,CSE,7.28,1,5,C++,Other,Poor,Placed,Infosys
+S1584,College D,CSE,6.55,5,2,Java,Other,Poor,Placed,Microsoft
+S1585,College C,Electrical,7.38,1,1,Python,Other,Poor,Not Placed,None
+S1586,College A,Civil,5.47,0,7,C++,Other,Average,Placed,TCS
+S1587,College E,CSE,5.36,3,1,Machine Learning,Male,Poor,Not Placed,None
+S1588,College B,Electrical,9.05,0,10,C++,Male,Average,Not Placed,None
+S1589,College A,ECE,5.01,1,9,C++,Other,Poor,Not Placed,None
+S1590,College D,Electrical,9.99,2,4,C++,Male,Good,Placed,TCS
+S1591,College E,CSE,7.12,0,2,SQL,Female,Good,Not Placed,None
+S1592,College B,Mechanical,6.62,2,5,Data Science,Female,Good,Placed,Infosys
+S1593,College A,IT,9.33,0,7,Machine Learning,Other,Average,Placed,Infosys
+S1594,College B,CSE,8.0,2,10,Java,Female,Good,Placed,TCS
+S1595,College A,Electrical,8.34,5,1,Python,Male,Excellent,Placed,Infosys
+S1596,College B,ECE,6.57,2,5,Machine Learning,Other,Good,Not Placed,None
+S1597,College A,ECE,6.07,3,4,Python,Female,Good,Placed,None
+S1598,College B,Mechanical,9.45,5,3,Python,Male,Poor,Placed,Microsoft
+S1599,College A,CSE,9.32,0,2,Python,Male,Excellent,Placed,Google
+S1600,College A,IT,7.63,1,10,Machine Learning,Other,Poor,Placed,Wipro
+S1601,College D,ECE,8.08,2,3,Data Science,Female,Excellent,Placed,TCS
+S1602,College D,Mechanical,7.61,0,10,C++,Male,Excellent,Not Placed,None
+S1603,College C,Civil,6.46,5,10,Java,Other,Excellent,Placed,TCS
+S1604,College E,Civil,9.42,3,8,C++,Female,Poor,Placed,Microsoft
+S1605,College B,IT,5.66,5,0,None,Male,Excellent,Placed,TCS
+S1606,College A,Civil,7.22,5,7,C++,Male,Average,Placed,Amazon
+S1607,College D,IT,9.91,1,7,Python,Male,Good,Placed,Wipro
+S1608,College E,ECE,9.19,0,7,Python,Male,Good,Not Placed,None
+S1609,College E,CSE,6.26,1,9,SQL,Other,Good,Not Placed,None
+S1610,College E,Electrical,7.13,5,5,Machine Learning,Other,Average,Not Placed,None
+S1611,College B,Mechanical,8.86,1,4,Machine Learning,Female,Average,Not Placed,None
+S1612,College B,CSE,8.86,2,9,SQL,Female,Poor,Placed,Microsoft
+S1613,College B,Mechanical,6.64,2,10,SQL,Other,Good,Not Placed,None
+S1614,College D,CSE,7.99,1,4,Java,Other,Average,Not Placed,None
+S1615,College B,CSE,5.48,4,8,C++,Other,Good,Not Placed,None
+S1616,College D,CSE,9.28,2,3,Data Science,Female,Poor,Placed,Microsoft
+S1617,College C,IT,6.51,5,10,Java,Female,Poor,Placed,Amazon
+S1618,College C,IT,6.42,2,9,Machine Learning,Female,Average,Placed,Microsoft
+S1619,College A,CSE,7.55,2,2,Python,Other,Good,Not Placed,None
+S1620,College C,CSE,5.13,1,2,Machine Learning,Male,Poor,Placed,Infosys
+S1621,College D,IT,5.1,1,2,Data Science,Male,Average,Not Placed,None
+S1622,College C,ECE,9.28,5,8,Machine Learning,Female,Excellent,Placed,Wipro
+S1623,College C,CSE,6.91,4,7,Data Science,Female,Good,Placed,None
+S1624,College D,ECE,9.98,1,7,Machine Learning,Male,Excellent,Placed,TCS
+S1625,College B,ECE,7.32,2,9,SQL,Other,Poor,Not Placed,None
+S1626,College D,Civil,9.22,5,8,Data Science,Female,Poor,Not Placed,None
+S1627,College B,Civil,6.93,5,6,C++,Other,Good,Not Placed,None
+S1628,College A,IT,7.05,1,2,Python,Other,Average,Placed,Amazon
+S1629,College D,Electrical,8.06,3,4,Java,Other,Average,Not Placed,None
+S1630,College D,Mechanical,9.28,5,8,None,Male,Excellent,Not Placed,None
+S1631,College A,CSE,6.17,5,9,Machine Learning,Female,Poor,Not Placed,None
+S1632,College E,IT,8.71,4,7,Java,Other,Excellent,Not Placed,None
+S1633,College A,Mechanical,5.57,5,4,C++,Male,Good,Placed,Infosys
+S1634,College D,ECE,7.86,0,3,Data Science,Female,Good,Placed,Amazon
+S1635,College D,Mechanical,7.51,5,9,C++,Male,Average,Not Placed,None
+S1636,College C,IT,8.42,1,2,SQL,Other,Poor,Not Placed,None
+S1637,College D,Electrical,9.5,3,6,Data Science,Male,Good,Placed,None
+S1638,College C,Mechanical,5.43,3,6,Python,Female,Excellent,Not Placed,None
+S1639,College E,IT,8.63,2,4,Python,Female,Average,Not Placed,None
+S1640,College B,Mechanical,8.47,0,4,Data Science,Other,Poor,Not Placed,None
+S1641,College D,IT,6.55,3,1,Data Science,Other,Good,Placed,TCS
+S1642,College B,CSE,5.29,5,3,Machine Learning,Male,Average,Placed,Amazon
+S1643,College B,ECE,5.39,2,5,Python,Female,Poor,Not Placed,None
+S1644,College E,Mechanical,5.2,5,6,SQL,Male,Good,Placed,Microsoft
+S1645,College C,Mechanical,9.78,0,4,Java,Female,Poor,Placed,None
+S1646,College C,CSE,9.12,1,10,Data Science,Other,Excellent,Placed,Amazon
+S1647,College E,CSE,5.33,1,0,SQL,Other,Good,Not Placed,None
+S1648,College D,Civil,6.54,4,3,C++,Male,Poor,Placed,TCS
+S1649,College B,IT,7.05,5,0,Machine Learning,Female,Average,Not Placed,None
+S1650,College C,Civil,5.46,3,7,C++,Other,Good,Not Placed,None
+S1651,College E,Mechanical,8.27,2,5,SQL,Female,Average,Placed,Google
+S1652,College C,Electrical,7.58,4,4,None,Male,Excellent,Not Placed,None
+S1653,College D,Electrical,7.89,3,7,Machine Learning,Female,Poor,Placed,Infosys
+S1654,College E,CSE,9.28,0,0,Java,Other,Poor,Not Placed,None
+S1655,College B,IT,6.58,3,3,Python,Other,Good,Placed,TCS
+S1656,College C,Electrical,6.56,2,6,C++,Male,Poor,Not Placed,None
+S1657,College C,CSE,6.78,4,4,Data Science,Male,Excellent,Not Placed,None
+S1658,College D,IT,8.32,0,4,Python,Other,Excellent,Placed,Infosys
+S1659,College B,IT,5.06,1,1,Java,Female,Average,Placed,Wipro
+S1660,College A,ECE,5.46,0,5,C++,Other,Average,Placed,Microsoft
+S1661,College D,Electrical,6.28,3,1,Python,Other,Average,Not Placed,None
+S1662,College E,ECE,8.88,5,0,None,Other,Excellent,Placed,Infosys
+S1663,College B,ECE,6.34,5,5,Machine Learning,Male,Good,Placed,TCS
+S1664,College B,Mechanical,9.06,5,3,SQL,Other,Average,Not Placed,None
+S1665,College A,Mechanical,8.37,5,1,Data Science,Female,Good,Placed,Amazon
+S1666,College E,CSE,8.83,4,1,Java,Female,Good,Not Placed,None
+S1667,College B,IT,6.69,5,9,None,Male,Poor,Placed,TCS
+S1668,College C,Civil,7.11,4,10,C++,Male,Good,Not Placed,None
+S1669,College B,Civil,6.79,2,0,Java,Female,Excellent,Not Placed,None
+S1670,College B,IT,7.27,5,4,C++,Female,Good,Placed,Wipro
+S1671,College B,CSE,7.55,4,7,SQL,Male,Average,Placed,Microsoft
+S1672,College D,ECE,5.12,3,6,C++,Male,Excellent,Not Placed,None
+S1673,College D,Mechanical,6.95,3,5,Python,Male,Average,Placed,Infosys
+S1674,College A,CSE,9.29,1,9,Machine Learning,Other,Good,Placed,None
+S1675,College B,ECE,5.99,4,2,None,Female,Excellent,Placed,Amazon
+S1676,College C,ECE,7.41,1,6,Python,Male,Excellent,Not Placed,None
+S1677,College A,IT,8.13,3,8,C++,Female,Excellent,Not Placed,None
+S1678,College D,IT,8.43,5,4,Machine Learning,Other,Excellent,Placed,Amazon
+S1679,College E,ECE,8.34,3,3,Data Science,Other,Average,Placed,Wipro
+S1680,College A,Civil,6.71,3,2,Java,Other,Average,Not Placed,None
+S1681,College B,CSE,6.72,4,5,C++,Other,Excellent,Placed,Wipro
+S1682,College E,Electrical,6.3,4,0,Python,Other,Average,Not Placed,None
+S1683,College C,CSE,9.82,3,9,C++,Male,Poor,Not Placed,None
+S1684,College E,Mechanical,9.9,1,3,Python,Female,Good,Placed,Wipro
+S1685,College A,Electrical,9.4,3,6,Data Science,Male,Excellent,Not Placed,None
+S1686,College A,IT,7.2,4,6,Machine Learning,Female,Poor,Placed,Google
+S1687,College C,ECE,8.74,4,10,Python,Male,Good,Not Placed,None
+S1688,College A,IT,9.08,3,5,Java,Male,Poor,Not Placed,None
+S1689,College D,ECE,8.8,3,9,None,Female,Poor,Placed,None
+S1690,College A,CSE,6.58,3,8,Machine Learning,Female,Excellent,Placed,Infosys
+S1691,College D,Civil,6.09,2,10,Java,Male,Average,Not Placed,None
+S1692,College C,Mechanical,5.64,2,0,Java,Male,Average,Placed,Infosys
+S1693,College C,IT,8.42,1,6,None,Male,Good,Placed,Wipro
+S1694,College C,ECE,7.14,3,4,Java,Female,Excellent,Placed,Microsoft
+S1695,College A,IT,6.31,2,0,C++,Male,Average,Not Placed,None
+S1696,College E,CSE,6.6,4,8,C++,Other,Poor,Not Placed,None
+S1697,College B,Electrical,6.03,1,3,SQL,Other,Good,Not Placed,None
+S1698,College E,IT,5.36,3,3,SQL,Female,Good,Not Placed,None
+S1699,College C,Mechanical,7.96,2,4,Python,Male,Poor,Placed,Google
+S1700,College B,Electrical,7.32,1,1,SQL,Male,Good,Not Placed,None
+S1701,College A,Civil,7.53,0,3,SQL,Female,Poor,Not Placed,None
+S1702,College D,IT,6.25,0,0,Python,Other,Excellent,Placed,Infosys
+S1703,College E,CSE,7.99,3,8,Python,Other,Average,Placed,TCS
+S1704,College D,CSE,7.87,4,4,None,Female,Excellent,Placed,Microsoft
+S1705,College D,Mechanical,9.75,5,3,Java,Male,Poor,Placed,None
+S1706,College A,CSE,7.35,0,2,Python,Other,Poor,Placed,Microsoft
+S1707,College C,CSE,8.61,4,3,C++,Male,Excellent,Placed,Wipro
+S1708,College B,Civil,9.01,3,1,Machine Learning,Female,Good,Not Placed,None
+S1709,College B,IT,5.93,2,10,Machine Learning,Male,Good,Not Placed,None
+S1710,College B,IT,6.44,1,7,Java,Male,Excellent,Not Placed,None
+S1711,College E,ECE,7.79,1,2,Data Science,Male,Excellent,Placed,Wipro
+S1712,College A,Electrical,9.01,1,3,Data Science,Male,Average,Placed,None
+S1713,College A,IT,5.96,2,9,Python,Other,Good,Not Placed,None
+S1714,College E,Mechanical,6.21,1,3,Data Science,Male,Good,Not Placed,None
+S1715,College D,CSE,5.11,4,10,SQL,Female,Excellent,Placed,Wipro
+S1716,College A,CSE,7.64,5,8,C++,Female,Good,Placed,None
+S1717,College B,Mechanical,7.81,5,7,Python,Male,Average,Not Placed,None
+S1718,College D,IT,7.45,3,3,Machine Learning,Female,Average,Placed,None
+S1719,College A,Mechanical,7.92,4,8,SQL,Other,Good,Not Placed,None
+S1720,College B,Electrical,8.76,4,10,Machine Learning,Female,Good,Placed,None
+S1721,College B,Mechanical,7.68,1,8,Java,Female,Average,Placed,Amazon
+S1722,College D,Electrical,9.8,5,1,None,Female,Poor,Not Placed,None
+S1723,College C,IT,9.98,5,4,Python,Male,Poor,Placed,Wipro
+S1724,College D,IT,8.94,4,7,Python,Female,Average,Placed,Amazon
+S1725,College E,ECE,7.85,0,2,Machine Learning,Other,Good,Not Placed,None
+S1726,College C,Civil,7.92,0,4,Python,Other,Excellent,Placed,Amazon
+S1727,College D,CSE,5.17,0,8,Java,Female,Poor,Placed,Wipro
+S1728,College B,Civil,6.62,0,10,Python,Other,Average,Not Placed,None
+S1729,College C,Electrical,5.91,5,2,Python,Female,Good,Not Placed,None
+S1730,College A,ECE,5.3,3,7,SQL,Female,Good,Not Placed,None
+S1731,College C,ECE,7.15,5,3,Python,Other,Average,Placed,None
+S1732,College A,IT,8.83,5,5,None,Female,Poor,Not Placed,None
+S1733,College B,Mechanical,7.67,0,4,Java,Female,Excellent,Not Placed,None
+S1734,College A,Civil,6.97,3,8,None,Male,Average,Not Placed,None
+S1735,College E,IT,7.64,5,9,Java,Female,Good,Not Placed,None
+S1736,College A,IT,6.73,3,3,C++,Other,Good,Not Placed,None
+S1737,College E,ECE,5.55,5,8,SQL,Male,Excellent,Not Placed,None
+S1738,College E,Mechanical,8.96,3,3,None,Other,Good,Not Placed,None
+S1739,College A,IT,7.04,2,9,Data Science,Other,Excellent,Not Placed,None
+S1740,College C,IT,5.31,2,0,SQL,Female,Poor,Placed,TCS
+S1741,College B,IT,7.03,2,7,Java,Male,Average,Placed,TCS
+S1742,College B,CSE,7.47,4,3,Python,Female,Poor,Placed,None
+S1743,College C,CSE,9.81,0,4,Machine Learning,Male,Good,Placed,Infosys
+S1744,College D,ECE,6.28,0,4,C++,Other,Average,Placed,Wipro
+S1745,College B,CSE,5.87,4,0,None,Female,Excellent,Placed,TCS
+S1746,College D,Mechanical,5.35,3,5,SQL,Other,Average,Not Placed,None
+S1747,College A,ECE,6.31,2,2,Data Science,Other,Excellent,Not Placed,None
+S1748,College E,Electrical,9.2,2,0,Data Science,Male,Poor,Placed,TCS
+S1749,College E,Electrical,7.9,4,4,Python,Male,Average,Placed,Infosys
+S1750,College A,Civil,7.96,0,9,SQL,Male,Average,Placed,Wipro
+S1751,College B,Electrical,6.26,5,3,Java,Male,Poor,Placed,TCS
+S1752,College C,IT,5.75,4,10,Java,Male,Poor,Not Placed,None
+S1753,College D,IT,8.66,0,5,C++,Other,Good,Not Placed,None
+S1754,College B,Civil,9.8,4,5,C++,Other,Good,Placed,Wipro
+S1755,College E,CSE,5.45,1,8,Java,Male,Poor,Placed,None
+S1756,College E,ECE,8.0,2,2,SQL,Male,Poor,Not Placed,None
+S1757,College A,CSE,9.99,2,9,SQL,Male,Excellent,Not Placed,None
+S1758,College D,IT,6.32,4,2,None,Other,Average,Not Placed,None
+S1759,College C,CSE,8.65,1,1,SQL,Other,Excellent,Not Placed,None
+S1760,College E,Civil,9.4,5,8,SQL,Male,Poor,Placed,None
+S1761,College D,CSE,7.3,0,2,Machine Learning,Female,Poor,Placed,Amazon
+S1762,College D,CSE,7.24,4,2,Machine Learning,Other,Average,Not Placed,None
+S1763,College B,Civil,9.31,4,10,Machine Learning,Other,Poor,Not Placed,None
+S1764,College D,Electrical,8.53,4,2,SQL,Male,Poor,Not Placed,None
+S1765,College A,ECE,7.82,3,7,None,Female,Excellent,Placed,Infosys
+S1766,College B,ECE,9.71,4,7,Java,Other,Poor,Not Placed,None
+S1767,College C,Mechanical,7.31,3,1,Machine Learning,Other,Excellent,Not Placed,None
+S1768,College B,IT,7.55,1,6,C++,Female,Excellent,Placed,TCS
+S1769,College C,Mechanical,9.76,1,8,SQL,Female,Good,Placed,Infosys
+S1770,College D,Civil,6.4,3,7,Java,Male,Poor,Not Placed,None
+S1771,College A,Electrical,8.32,2,2,Data Science,Female,Excellent,Placed,Infosys
+S1772,College C,CSE,8.65,4,2,C++,Female,Average,Placed,Wipro
+S1773,College D,Civil,8.37,0,1,Python,Female,Average,Placed,None
+S1774,College B,Civil,6.18,2,10,Data Science,Other,Good,Not Placed,None
+S1775,College D,Mechanical,9.47,0,0,Machine Learning,Other,Excellent,Placed,Amazon
+S1776,College A,Mechanical,8.29,4,2,None,Female,Excellent,Placed,TCS
+S1777,College C,Mechanical,9.05,5,9,Python,Other,Good,Not Placed,None
+S1778,College C,Civil,7.87,0,7,Machine Learning,Female,Good,Not Placed,None
+S1779,College A,Civil,5.07,0,8,Machine Learning,Male,Good,Not Placed,None
+S1780,College B,IT,7.4,2,8,SQL,Male,Average,Placed,TCS
+S1781,College A,ECE,8.55,3,10,Machine Learning,Other,Excellent,Placed,Google
+S1782,College B,Electrical,5.06,4,5,Machine Learning,Female,Good,Placed,TCS
+S1783,College E,Mechanical,6.57,5,8,Python,Other,Good,Not Placed,None
+S1784,College E,Civil,5.98,5,4,Java,Male,Good,Not Placed,None
+S1785,College E,Mechanical,8.07,3,5,Machine Learning,Other,Average,Not Placed,None
+S1786,College E,CSE,5.78,5,7,None,Male,Excellent,Not Placed,None
+S1787,College B,ECE,8.71,4,10,Data Science,Female,Poor,Placed,Wipro
+S1788,College B,Civil,7.92,0,10,C++,Male,Poor,Not Placed,None
+S1789,College B,IT,7.47,0,6,Java,Other,Poor,Not Placed,None
+S1790,College A,Mechanical,8.2,3,0,SQL,Female,Excellent,Not Placed,None
+S1791,College C,IT,6.14,0,6,Java,Other,Good,Not Placed,None
+S1792,College B,Mechanical,5.13,1,10,Python,Other,Poor,Placed,None
+S1793,College A,ECE,8.52,5,6,Java,Female,Poor,Placed,Amazon
+S1794,College A,Electrical,8.03,1,3,Data Science,Female,Average,Placed,TCS
+S1795,College A,IT,8.79,4,3,Java,Other,Poor,Placed,Wipro
+S1796,College A,CSE,5.27,5,2,SQL,Male,Good,Not Placed,None
+S1797,College D,Mechanical,8.34,1,7,Data Science,Female,Good,Placed,Infosys
+S1798,College E,Electrical,8.26,3,8,Data Science,Female,Poor,Not Placed,None
+S1799,College C,Mechanical,5.81,2,8,SQL,Male,Excellent,Not Placed,None
+S1800,College D,Civil,6.38,3,9,Data Science,Other,Poor,Placed,TCS
+S1801,College B,Mechanical,9.05,2,4,None,Other,Poor,Placed,TCS
+S1802,College D,CSE,7.94,1,5,Python,Female,Poor,Placed,Microsoft
+S1803,College C,ECE,8.59,0,0,Python,Male,Good,Not Placed,None
+S1804,College C,IT,7.12,4,0,Java,Female,Good,Not Placed,None
+S1805,College D,CSE,8.95,2,10,None,Other,Good,Placed,Microsoft
+S1806,College D,Mechanical,5.73,0,6,SQL,Other,Poor,Not Placed,None
+S1807,College E,Civil,6.52,1,9,Java,Other,Good,Not Placed,None
+S1808,College A,Civil,6.84,0,9,Python,Other,Excellent,Not Placed,None
+S1809,College E,CSE,8.16,2,5,C++,Female,Poor,Not Placed,None
+S1810,College C,Mechanical,5.35,5,3,Machine Learning,Other,Poor,Placed,Microsoft
+S1811,College D,Civil,7.93,2,3,None,Male,Average,Not Placed,None
+S1812,College E,Mechanical,9.89,5,7,Machine Learning,Female,Average,Not Placed,None
+S1813,College E,CSE,6.62,1,5,Machine Learning,Male,Poor,Placed,Wipro
+S1814,College C,Civil,6.38,2,4,Data Science,Female,Poor,Placed,TCS
+S1815,College C,ECE,5.84,5,0,Java,Other,Excellent,Not Placed,None
+S1816,College B,Civil,7.94,3,2,None,Female,Poor,Placed,TCS
+S1817,College E,IT,8.89,4,5,Java,Male,Excellent,Placed,Microsoft
+S1818,College A,CSE,8.78,3,5,Machine Learning,Female,Excellent,Not Placed,None
+S1819,College B,ECE,9.89,2,10,Python,Female,Excellent,Placed,Infosys
+S1820,College B,CSE,6.19,2,5,SQL,Male,Good,Placed,None
+S1821,College C,ECE,5.97,4,1,C++,Female,Average,Placed,Amazon
+S1822,College C,ECE,9.14,2,8,C++,Other,Good,Placed,Wipro
+S1823,College C,Mechanical,8.86,0,7,C++,Other,Excellent,Placed,Amazon
+S1824,College A,ECE,5.1,2,8,SQL,Female,Average,Placed,Microsoft
+S1825,College D,Electrical,5.96,2,6,None,Other,Excellent,Not Placed,None
+S1826,College D,Electrical,7.4,3,10,None,Male,Poor,Placed,Google
+S1827,College B,Electrical,7.7,2,7,Data Science,Female,Average,Placed,Wipro
+S1828,College B,Electrical,6.11,1,3,Data Science,Other,Excellent,Not Placed,None
+S1829,College B,Mechanical,6.14,4,10,SQL,Female,Poor,Placed,None
+S1830,College D,IT,5.81,4,1,SQL,Female,Good,Placed,Amazon
+S1831,College D,Electrical,9.08,1,3,SQL,Male,Good,Not Placed,None
+S1832,College C,CSE,9.68,4,9,SQL,Other,Good,Placed,Microsoft
+S1833,College A,Civil,6.74,0,1,Python,Other,Poor,Placed,Infosys
+S1834,College B,CSE,6.98,2,0,Machine Learning,Other,Excellent,Placed,Microsoft
+S1835,College B,Electrical,7.44,1,1,SQL,Female,Average,Not Placed,None
+S1836,College A,Civil,9.11,5,5,Data Science,Female,Excellent,Placed,Wipro
+S1837,College E,Civil,9.26,4,6,SQL,Female,Good,Not Placed,None
+S1838,College A,IT,9.45,4,0,SQL,Other,Excellent,Placed,Microsoft
+S1839,College C,CSE,5.2,3,6,Data Science,Male,Good,Not Placed,None
+S1840,College C,ECE,7.27,1,9,Java,Male,Excellent,Placed,Amazon
+S1841,College A,IT,5.72,0,5,C++,Other,Poor,Not Placed,None
+S1842,College C,ECE,5.43,2,4,Data Science,Female,Excellent,Not Placed,None
+S1843,College C,Mechanical,8.53,0,7,Data Science,Male,Excellent,Placed,Infosys
+S1844,College E,Electrical,7.82,5,1,Python,Other,Average,Placed,None
+S1845,College A,CSE,7.27,1,5,Data Science,Female,Poor,Placed,Microsoft
+S1846,College E,CSE,5.23,3,5,None,Male,Good,Not Placed,None
+S1847,College A,ECE,7.18,4,2,C++,Female,Excellent,Placed,Google
+S1848,College E,ECE,7.04,3,10,C++,Female,Average,Placed,Microsoft
+S1849,College A,Civil,5.57,2,0,Data Science,Other,Poor,Placed,Wipro
+S1850,College B,Civil,8.07,4,8,Java,Female,Poor,Placed,Infosys
+S1851,College E,Civil,7.66,4,5,None,Other,Average,Not Placed,None
+S1852,College D,CSE,8.65,0,5,None,Other,Poor,Placed,Infosys
+S1853,College B,Electrical,8.97,2,2,Python,Male,Average,Placed,Infosys
+S1854,College C,IT,9.72,4,7,Python,Male,Good,Not Placed,None
+S1855,College D,IT,9.8,3,1,None,Female,Poor,Placed,Wipro
+S1856,College D,CSE,8.26,1,5,Java,Other,Excellent,Placed,TCS
+S1857,College E,IT,7.25,0,9,C++,Female,Good,Placed,TCS
+S1858,College B,Civil,6.76,3,5,Data Science,Other,Average,Not Placed,None
+S1859,College E,CSE,7.67,4,5,C++,Male,Good,Not Placed,None
+S1860,College E,ECE,5.35,5,2,Machine Learning,Female,Poor,Not Placed,None
+S1861,College D,Electrical,7.27,5,1,Python,Other,Excellent,Not Placed,None
+S1862,College C,IT,8.57,2,0,Machine Learning,Female,Good,Placed,Wipro
+S1863,College D,Civil,6.66,1,6,Java,Other,Poor,Placed,Google
+S1864,College E,CSE,7.66,2,3,Java,Female,Excellent,Placed,Amazon
+S1865,College B,CSE,6.33,1,6,Python,Male,Poor,Not Placed,None
+S1866,College D,CSE,9.46,3,6,Data Science,Female,Average,Not Placed,None
+S1867,College D,Electrical,5.02,3,9,C++,Other,Good,Placed,Microsoft
+S1868,College B,ECE,7.47,0,8,Java,Female,Excellent,Not Placed,None
+S1869,College A,Electrical,8.08,0,3,SQL,Female,Poor,Not Placed,None
+S1870,College B,IT,6.84,3,5,SQL,Female,Good,Not Placed,None
+S1871,College A,IT,5.49,3,0,None,Female,Excellent,Placed,Google
+S1872,College A,CSE,8.62,4,9,Machine Learning,Other,Average,Placed,Amazon
+S1873,College D,CSE,6.76,3,10,C++,Female,Poor,Placed,TCS
+S1874,College C,Civil,6.02,3,7,C++,Female,Average,Not Placed,None
+S1875,College A,Electrical,6.48,3,1,Java,Female,Excellent,Not Placed,None
+S1876,College C,ECE,9.47,5,5,None,Male,Good,Placed,Google
+S1877,College D,IT,6.66,4,4,SQL,Male,Average,Not Placed,None
+S1878,College D,Civil,9.65,3,8,Java,Other,Good,Placed,Wipro
+S1879,College B,IT,5.09,4,3,C++,Female,Average,Placed,None
+S1880,College D,Electrical,9.8,2,6,None,Other,Good,Not Placed,None
+S1881,College D,Civil,6.04,3,5,Java,Male,Excellent,Placed,Amazon
+S1882,College C,IT,5.8,1,8,None,Female,Poor,Not Placed,None
+S1883,College A,ECE,7.53,0,5,Python,Female,Good,Placed,Infosys
+S1884,College B,Electrical,6.08,2,2,Java,Female,Excellent,Not Placed,None
+S1885,College C,Electrical,8.2,3,4,Data Science,Male,Average,Not Placed,None
+S1886,College D,Civil,8.83,3,4,Machine Learning,Other,Average,Placed,None
+S1887,College B,CSE,7.63,1,6,Machine Learning,Other,Good,Not Placed,None
+S1888,College B,ECE,7.75,0,7,Machine Learning,Other,Poor,Placed,Google
+S1889,College C,Electrical,5.02,5,5,C++,Other,Good,Not Placed,None
+S1890,College E,CSE,9.21,1,5,SQL,Male,Average,Placed,TCS
+S1891,College E,Civil,6.96,2,3,SQL,Female,Good,Not Placed,None
+S1892,College D,Electrical,8.46,1,3,Python,Female,Good,Placed,TCS
+S1893,College D,CSE,7.59,0,4,Data Science,Male,Poor,Placed,Amazon
+S1894,College A,CSE,7.17,5,9,Python,Other,Excellent,Not Placed,None
+S1895,College D,Electrical,7.14,4,5,Data Science,Female,Good,Placed,None
+S1896,College E,Civil,9.64,2,0,Machine Learning,Male,Good,Placed,Amazon
+S1897,College D,Mechanical,9.0,3,6,C++,Female,Good,Placed,TCS
+S1898,College E,Civil,9.98,1,1,Data Science,Other,Excellent,Placed,Infosys
+S1899,College B,ECE,5.22,3,1,Data Science,Other,Average,Placed,None
+S1900,College B,IT,5.45,1,3,Data Science,Female,Good,Placed,Google
+S1901,College C,IT,5.95,0,0,SQL,Female,Good,Not Placed,None
+S1902,College B,CSE,6.82,4,0,Java,Other,Good,Placed,Amazon
+S1903,College C,Civil,7.36,0,10,None,Female,Average,Placed,TCS
+S1904,College C,ECE,9.93,4,8,C++,Female,Excellent,Not Placed,None
+S1905,College B,IT,9.82,1,2,Machine Learning,Female,Average,Not Placed,None
+S1906,College C,Electrical,8.75,5,0,Python,Female,Excellent,Placed,Wipro
+S1907,College D,Civil,6.43,3,10,Machine Learning,Male,Excellent,Not Placed,None
+S1908,College B,IT,5.44,4,2,Python,Other,Excellent,Placed,Infosys
+S1909,College B,Mechanical,5.72,5,2,None,Other,Good,Not Placed,None
+S1910,College C,ECE,7.69,1,3,None,Female,Excellent,Not Placed,None
+S1911,College A,Mechanical,8.63,4,10,Java,Other,Excellent,Not Placed,None
+S1912,College B,CSE,8.78,0,1,C++,Male,Average,Not Placed,None
+S1913,College B,Civil,9.33,5,0,Python,Other,Excellent,Placed,Infosys
+S1914,College E,Civil,5.85,5,8,None,Female,Poor,Placed,Infosys
+S1915,College C,Electrical,9.16,0,5,Python,Female,Poor,Placed,Microsoft
+S1916,College B,IT,7.45,4,2,Python,Female,Good,Placed,None
+S1917,College D,IT,5.75,5,7,Machine Learning,Male,Poor,Not Placed,None
+S1918,College C,IT,6.33,3,6,None,Female,Excellent,Placed,Microsoft
+S1919,College C,Electrical,6.78,5,10,Machine Learning,Other,Average,Placed,TCS
+S1920,College D,Civil,8.56,2,9,Machine Learning,Male,Average,Not Placed,None
+S1921,College A,CSE,8.97,1,5,Machine Learning,Other,Good,Placed,None
+S1922,College A,Civil,8.96,2,6,Python,Male,Poor,Not Placed,None
+S1923,College A,CSE,6.03,1,7,None,Other,Excellent,Placed,Infosys
+S1924,College D,Mechanical,6.98,5,4,None,Female,Poor,Not Placed,None
+S1925,College D,Electrical,6.23,2,8,C++,Other,Poor,Placed,Google
+S1926,College A,CSE,7.91,5,4,Machine Learning,Male,Good,Not Placed,None
+S1927,College D,CSE,5.85,0,1,C++,Male,Excellent,Not Placed,None
+S1928,College E,Mechanical,7.42,0,0,Data Science,Other,Average,Placed,Infosys
+S1929,College D,Mechanical,8.67,4,5,Data Science,Male,Poor,Not Placed,None
+S1930,College C,IT,8.49,1,2,Data Science,Male,Poor,Placed,TCS
+S1931,College E,ECE,9.86,3,7,C++,Male,Average,Not Placed,None
+S1932,College A,ECE,7.07,1,1,SQL,Male,Poor,Not Placed,None
+S1933,College E,Electrical,6.14,0,5,Machine Learning,Other,Poor,Not Placed,None
+S1934,College E,Electrical,5.39,0,1,Machine Learning,Male,Good,Not Placed,None
+S1935,College A,CSE,7.48,0,4,Java,Male,Poor,Placed,Microsoft
+S1936,College E,Electrical,5.85,4,10,Python,Male,Average,Not Placed,None
+S1937,College E,IT,8.74,1,8,Machine Learning,Female,Excellent,Placed,Wipro
+S1938,College A,Mechanical,5.14,0,2,Java,Male,Average,Not Placed,None
+S1939,College C,ECE,9.81,4,8,Python,Female,Poor,Not Placed,None
+S1940,College E,Civil,8.05,3,8,Data Science,Female,Good,Not Placed,None
+S1941,College A,Civil,7.57,3,9,Java,Female,Poor,Not Placed,None
+S1942,College B,Electrical,6.7,0,10,None,Male,Average,Not Placed,None
+S1943,College C,IT,5.47,2,3,Machine Learning,Female,Excellent,Not Placed,None
+S1944,College C,CSE,7.33,1,0,Data Science,Female,Average,Placed,Google
+S1945,College C,Mechanical,9.16,4,8,Data Science,Male,Average,Placed,TCS
+S1946,College E,CSE,9.8,0,4,Java,Female,Excellent,Placed,None
+S1947,College B,Mechanical,5.92,5,0,Machine Learning,Female,Average,Not Placed,None
+S1948,College E,IT,9.04,4,3,None,Other,Poor,Not Placed,None
+S1949,College D,IT,7.92,5,2,Java,Male,Average,Not Placed,None
+S1950,College B,Civil,5.71,5,7,Python,Other,Excellent,Not Placed,None
+S1951,College A,Mechanical,8.67,0,8,SQL,Female,Average,Not Placed,None
+S1952,College E,Electrical,6.92,5,1,C++,Male,Excellent,Placed,TCS
+S1953,College C,Electrical,7.99,1,8,None,Other,Average,Placed,None
+S1954,College B,Mechanical,8.86,1,2,Python,Other,Excellent,Placed,Infosys
+S1955,College B,CSE,9.54,1,4,Data Science,Other,Excellent,Placed,Google
+S1956,College B,Civil,9.84,3,2,None,Other,Average,Placed,None
+S1957,College E,ECE,7.68,3,3,Java,Other,Good,Not Placed,None
+S1958,College E,CSE,6.93,4,9,None,Male,Excellent,Placed,Wipro
+S1959,College B,IT,9.62,5,2,None,Female,Excellent,Placed,Microsoft
+S1960,College E,Electrical,5.37,2,8,Java,Other,Average,Placed,Infosys
+S1961,College D,ECE,5.25,1,3,C++,Other,Excellent,Not Placed,None
+S1962,College B,IT,6.46,0,5,SQL,Male,Excellent,Not Placed,None
+S1963,College E,Civil,8.88,1,9,None,Male,Poor,Not Placed,None
+S1964,College B,CSE,8.86,3,8,None,Female,Good,Placed,TCS
+S1965,College D,Electrical,8.12,2,4,C++,Other,Poor,Not Placed,None
+S1966,College D,IT,6.68,3,10,None,Male,Excellent,Placed,Amazon
+S1967,College E,CSE,7.96,0,6,Machine Learning,Female,Poor,Not Placed,None
+S1968,College B,Mechanical,5.43,4,6,Machine Learning,Female,Good,Not Placed,None
+S1969,College E,Civil,6.82,3,7,C++,Male,Good,Not Placed,None
+S1970,College D,ECE,5.29,5,8,Machine Learning,Other,Average,Not Placed,None
+S1971,College E,CSE,5.83,2,4,Java,Female,Excellent,Not Placed,None
+S1972,College B,IT,8.28,0,0,Java,Male,Poor,Not Placed,None
+S1973,College D,ECE,7.85,5,7,Python,Other,Poor,Not Placed,None
+S1974,College E,ECE,8.59,3,10,SQL,Female,Average,Not Placed,None
+S1975,College B,CSE,6.09,2,4,Java,Male,Good,Not Placed,None
+S1976,College D,CSE,9.57,5,4,Machine Learning,Other,Poor,Not Placed,None
+S1977,College A,CSE,8.12,4,4,Machine Learning,Male,Good,Placed,None
+S1978,College B,CSE,7.11,0,9,SQL,Other,Excellent,Placed,Wipro
+S1979,College A,Civil,5.76,5,4,Machine Learning,Male,Poor,Not Placed,None
+S1980,College D,Electrical,8.37,5,8,Java,Other,Average,Placed,Google
+S1981,College E,Mechanical,7.81,2,3,Data Science,Male,Poor,Not Placed,None
+S1982,College A,Mechanical,5.05,1,8,Data Science,Female,Poor,Placed,Infosys
+S1983,College E,ECE,9.63,5,3,Data Science,Female,Excellent,Placed,TCS
+S1984,College B,Electrical,6.81,5,6,Java,Female,Poor,Placed,Google
+S1985,College E,Mechanical,9.78,0,0,None,Other,Poor,Placed,Wipro
+S1986,College E,IT,6.09,2,8,C++,Female,Poor,Placed,Amazon
+S1987,College A,ECE,7.48,5,0,Machine Learning,Male,Good,Not Placed,None
+S1988,College E,IT,5.37,1,0,Data Science,Female,Average,Not Placed,None
+S1989,College B,IT,8.65,4,7,Data Science,Male,Good,Placed,TCS
+S1990,College B,Civil,6.48,5,10,Python,Male,Excellent,Not Placed,None
+S1991,College E,Electrical,9.52,0,2,C++,Female,Average,Placed,Infosys
+S1992,College C,CSE,8.67,3,10,Machine Learning,Male,Good,Placed,Google
+S1993,College C,Civil,7.06,2,4,Machine Learning,Male,Poor,Placed,Google
+S1994,College C,Electrical,7.33,3,3,Java,Female,Average,Not Placed,None
+S1995,College B,IT,6.87,2,10,Java,Other,Good,Placed,Google
+S1996,College A,IT,5.3,3,10,Java,Male,Excellent,Not Placed,None
+S1997,College E,CSE,9.26,5,2,C++,Male,Good,Not Placed,None
+S1998,College B,CSE,5.42,2,4,Java,Female,Poor,Placed,Microsoft
+S1999,College B,IT,5.21,3,2,Machine Learning,Other,Average,Not Placed,None
+S2000,College E,Electrical,5.98,2,0,Data Science,Other,Average,Placed,Infosys

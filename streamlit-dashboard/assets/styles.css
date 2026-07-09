@@ -1,0 +1,143 @@
+/* ============================================================
+   Lumen Analytics — Custom CSS
+   Indigo #4F46E5 primary, Sky #0EA5E9 secondary
+   Clean cards, soft shadows, rounded corners (12px+)
+   ============================================================ */
+
+/* Global typography */
+html, body, [class*="css"] {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hide Streamlit default chrome */
+#MainMenu { visibility: hidden; }
+footer { visibility: hidden; }
+header[data-testid="stHeader"] { background: transparent; }
+
+/* Page background */
+.stApp {
+  background: #F8FAFC;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+  background: #FFFFFF;
+  border-right: 1px solid #E2E8F0;
+}
+section[data-testid="stSidebar"] .lumen-logo {
+  font-size: 1.25rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #4F46E5, #818CF8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.25rem;
+}
+section[data-testid="stSidebar"] .lumen-tagline {
+  font-size: 0.7rem;
+  color: #64748B;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 1.5rem;
+}
+
+/* KPI cards */
+.lumen-kpi {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+  transition: all 0.25s ease;
+}
+.lumen-kpi:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.1);
+}
+.lumen-kpi-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #64748B;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.lumen-kpi-dot {
+  width: 6px; height: 6px; border-radius: 999px; display: inline-block;
+}
+.lumen-kpi-value {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin-top: 8px;
+  letter-spacing: -0.02em;
+}
+.lumen-kpi-delta {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 6px;
+  margin-left: 8px;
+}
+.lumen-kpi-delta.up { background: rgba(34, 197, 94, 0.1); color: #16A34A; }
+.lumen-kpi-delta.down { background: rgba(239, 68, 68, 0.1); color: #DC2626; }
+
+/* AI Insights panel */
+.lumen-ai-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 12px;
+  transition: all 0.2s ease;
+  border-left-width: 4px;
+}
+.lumen-ai-card:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06); }
+.lumen-ai-card.trend { border-left-color: #0EA5E9; background: rgba(14, 165, 233, 0.04); }
+.lumen-ai-card.anomaly { border-left-color: #EF4444; background: rgba(239, 68, 68, 0.04); }
+.lumen-ai-card.recommendation { border-left-color: #F59E0B; background: rgba(245, 158, 11, 0.05); }
+.lumen-ai-card.highlight { border-left-color: #4F46E5; background: rgba(79, 70, 229, 0.04); }
+.lumen-ai-title { font-weight: 600; color: #0F172A; font-size: 0.875rem; }
+.lumen-ai-detail { font-size: 0.75rem; color: #64748B; margin-top: 4px; line-height: 1.5; }
+
+/* Buttons — rounder, brand */
+.stButton > button {
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  border: 1px solid #E2E8F0 !important;
+  transition: all 0.2s ease !important;
+}
+.stButton > button[kind="primary"] {
+  background: linear-gradient(135deg, #4F46E5, #6366F1) !important;
+  border: none !important;
+  box-shadow: 0 4px 14px -4px rgba(79, 70, 229, 0.5) !important;
+}
+.stButton > button[kind="primary"]:hover { transform: translateY(-1px); }
+
+/* Data frames — softer */
+[data-testid="stDataFrame"] { border-radius: 12px; overflow: hidden; }
+
+/* Login screen */
+.lumen-login { display: flex; justify-content: center; padding: 4rem 1rem; }
+.lumen-login-card { text-align: center; max-width: 420px; }
+.lumen-login-card h1 { font-size: 1.5rem; font-weight: 700; margin-top: 1rem; color: #0F172A; }
+.lumen-login-card p { color: #64748B; font-size: 0.875rem; }
+
+/* Top bar pills */
+.lumen-pill {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(34, 197, 94, 0.12);
+  color: #16A34A;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5 { letter-spacing: -0.02em; color: #0F172A; }

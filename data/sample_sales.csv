@@ -1,0 +1,721 @@
+id,date,month,region,product,category,units,revenue,cost,profit,customer_segment
+376,2025-08-02,2025-08,"Bengaluru, Karnataka",SBI,Finance,15,12611,7511,5100,Mid-Market
+424,2025-08-04,2025-08,"Chennai, Tamil Nadu",TCS,Technology,8,32898,16663,16235,Mid-Market
+417,2025-08-06,2025-08,"Ahmedabad, Gujarat",HDFC Bank,Finance,11,30812,15287,15525,Enterprise
+223,2025-08-06,2025-08,"Hyderabad, Telangana",L&T,Engineering,3,6965,3625,3340,SMB
+171,2025-08-06,2025-08,"Hyderabad, Telangana",HUL,FMCG,14,29909,14645,15264,Mid-Market
+37,2025-08-06,2025-08,"Ahmedabad, Gujarat",Infosys,Technology,15,12564,5924,6640,SMB
+569,2025-08-06,2025-08,"Jaipur, Rajasthan",TCS,Technology,2,13686,8096,5590,Enterprise
+159,2025-08-06,2025-08,"Kolkata, West Bengal",ITC Limited,FMCG,12,5164,2880,2284,Mid-Market
+445,2025-08-06,2025-08,"Jaipur, Rajasthan",SBI,Finance,6,4174,2131,2043,Mid-Market
+686,2025-08-07,2025-08,"Hyderabad, Telangana",HDFC Bank,Finance,14,27652,15266,12386,Mid-Market
+133,2025-08-07,2025-08,"Lucknow, Uttar Pradesh",Reliance Industries,Energy,7,37536,4294,33242,SMB
+607,2025-08-07,2025-08,"Kolkata, West Bengal",Infosys,Technology,7,19540,9649,9891,Enterprise
+695,2025-08-08,2025-08,"Bengaluru, Karnataka",Bharti Airtel,Telecom,13,10234,5431,4803,SMB
+264,2025-08-08,2025-08,"Lucknow, Uttar Pradesh",Bharti Airtel,Telecom,3,4563,2476,2087,Mid-Market
+129,2025-08-08,2025-08,"Mumbai, Maharashtra",SBI,Finance,14,18374,9580,8794,Enterprise
+428,2025-08-09,2025-08,"Mumbai, Maharashtra",L&T,Engineering,15,79286,42199,37087,Enterprise
+212,2025-08-10,2025-08,"Hyderabad, Telangana",ITC Limited,FMCG,3,644,372,272,SMB
+674,2025-08-12,2025-08,"Lucknow, Uttar Pradesh",HUL,FMCG,1,1202,600,602,SMB
+107,2025-08-12,2025-08,"Bhopal, Madhya Pradesh",HUL,FMCG,2,4730,2264,2466,Mid-Market
+708,2025-08-12,2025-08,"Ahmedabad, Gujarat",SBI,Finance,10,13521,7145,6376,Enterprise
+203,2025-08-12,2025-08,"New Delhi, Delhi",Bharti Airtel,Telecom,19,11925,5613,6312,SMB
+559,2025-08-13,2025-08,"Ahmedabad, Gujarat",Reliance Industries,Energy,12,34182,19837,14345,Mid-Market
+626,2025-08-13,2025-08,"Mumbai, Maharashtra",SBI,Finance,5,3700,1687,2013,Mid-Market
+283,2025-08-13,2025-08,"Jaipur, Rajasthan",Infosys,Technology,3,2763,1628,1135,SMB
+463,2025-08-13,2025-08,"Lucknow, Uttar Pradesh",Infosys,Technology,8,6380,3799,2581,SMB
+185,2025-08-14,2025-08,"Hyderabad, Telangana",HUL,FMCG,3,8072,4656,3416,Mid-Market
+457,2025-08-15,2025-08,"Amritsar, Punjab",Bharti Airtel,Telecom,7,4493,2087,2406,SMB
+389,2025-08-15,2025-08,"Amritsar, Punjab",SBI,Finance,13,6611,3812,2799,SMB
+364,2025-08-15,2025-08,"New Delhi, Delhi",Reliance Industries,Energy,10,16322,8437,7885,SMB
+579,2025-08-15,2025-08,"Hyderabad, Telangana",HUL,FMCG,8,9710,4453,5257,SMB
+498,2025-08-16,2025-08,"Ahmedabad, Gujarat",SBI,Finance,3,2548,1416,1132,Mid-Market
+436,2025-08-16,2025-08,"Mumbai, Maharashtra",Infosys,Technology,18,24874,11900,12974,Mid-Market
+572,2025-08-17,2025-08,"Chennai, Tamil Nadu",ICICI Bank,Finance,2,1428,779,649,SMB
+248,2025-08-17,2025-08,"Bengaluru, Karnataka",Bharti Airtel,Telecom,7,5492,2504,2988,SMB
+146,2025-08-19,2025-08,"Jaipur, Rajasthan",L&T,Engineering,8,15043,8777,6266,SMB
+492,2025-08-19,2025-08,"Lucknow, Uttar Pradesh",Reliance Industries,Energy,11,31180,16221,14959,Mid-Market
+291,2025-08-20,2025-08,"Jaipur, Rajasthan",TCS,Technology,9,17980,10554,7426,SMB
+95,2025-08-21,2025-08,"Kochi, Kerala",Reliance Industries,Energy,12,29967,14175,15792,Mid-Market
+573,2025-08-21,2025-08,"Mumbai, Maharashtra",ITC Limited,FMCG,4,2340,1263,1077,Enterprise
+372,2025-08-22,2025-08,"Amritsar, Punjab",SBI,Finance,15,14908,6803,8105,Mid-Market
+296,2025-08-22,2025-08,"Bengaluru, Karnataka",TCS,Technology,12,45536,21781,23755,Mid-Market
+262,2025-08-23,2025-08,"Chennai, Tamil Nadu",Infosys,Technology,15,26989,13101,13888,Mid-Market
+357,2025-08-24,2025-08,"Mumbai, Maharashtra",Bharti Airtel,Telecom,8,6170,2918,3252,SMB
+718,2025-08-24,2025-08,"Chennai, Tamil Nadu",HDFC Bank,Finance,4,3120,1813,1307,SMB
+255,2025-08-26,2025-08,"Kochi, Kerala",SBI,Finance,6,2310,1375,935,SMB
+163,2025-08-27,2025-08,"Jaipur, Rajasthan",HDFC Bank,Finance,8,24625,12108,12517,Enterprise
+391,2025-08-27,2025-08,"Kolkata, West Bengal",Reliance Industries,Energy,10,12200,6690,5510,SMB
+160,2025-08-27,2025-08,"Kochi, Kerala",Bharti Airtel,Telecom,5,7107,3817,3290,Mid-Market
+386,2025-08-27,2025-08,"Bengaluru, Karnataka",ITC Limited,FMCG,5,2969,1460,1509,Enterprise
+565,2025-08-27,2025-08,"Jaipur, Rajasthan",ITC Limited,FMCG,7,4732,2588,2144,Enterprise
+537,2025-08-27,2025-08,"Hyderabad, Telangana",L&T,Engineering,12,21002,12328,8674,SMB
+330,2025-08-28,2025-08,"Chennai, Tamil Nadu",Infosys,Technology,12,16439,9443,6996,Mid-Market
+242,2025-08-28,2025-08,"New Delhi, Delhi",L&T,Engineering,6,19198,10870,8328,Mid-Market
+536,2025-08-28,2025-08,"Chennai, Tamil Nadu",Bharti Airtel,Telecom,7,14265,8127,6138,Enterprise
+5,2025-08-28,2025-08,"Kolkata, West Bengal",L&T,Engineering,3,5986,2733,3253,SMB
+311,2025-08-28,2025-08,"Chennai, Tamil Nadu",Reliance Industries,Energy,14,33726,19162,14564,Mid-Market
+14,2025-08-28,2025-08,"Kochi, Kerala",Reliance Industries,Energy,1,3850,1902,1948,Enterprise
+165,2025-09-02,2025-09,"Mumbai, Maharashtra",ICICI Bank,Finance,12,22138,10329,11809,Enterprise
+593,2025-09-03,2025-09,"Amritsar, Punjab",Infosys,Technology,1,2045,1133,912,Enterprise
+140,2025-09-03,2025-09,"Mumbai, Maharashtra",HUL,FMCG,1,3433,1864,1569,Enterprise
+374,2025-09-03,2025-09,"Kolkata, West Bengal",TCS,Technology,4,8710,5197,3513,SMB
+705,2025-09-04,2025-09,"Amritsar, Punjab",TCS,Technology,7,22630,13418,9212,Mid-Market
+148,2025-09-04,2025-09,"Bhopal, Madhya Pradesh",HDFC Bank,Finance,1,3192,1716,1476,Enterprise
+172,2025-09-05,2025-09,"Kochi, Kerala",Bharti Airtel,Telecom,6,12853,6256,6597,Enterprise
+347,2025-09-05,2025-09,"Lucknow, Uttar Pradesh",Bharti Airtel,Telecom,6,10966,6255,4711,Enterprise
+454,2025-09-06,2025-09,"Mumbai, Maharashtra",HUL,FMCG,16,22363,11915,10448,SMB
+542,2025-09-06,2025-09,"Hyderabad, Telangana",Bharti Airtel,Telecom,11,9438,5115,4323,SMB
+618,2025-09-07,2025-09,"Jaipur, Rajasthan",L&T,Engineering,1,1721,953,768,SMB
+18,2025-09-07,2025-09,"Ahmedabad, Gujarat",Bharti Airtel,Telecom,6,6903,3228,3675,Mid-Market
+121,2025-09-08,2025-09,"Lucknow, Uttar Pradesh",L&T,Engineering,2,3799,2118,1681,SMB
+366,2025-09-08,2025-09,"Bengaluru, Karnataka",TCS,Technology,2,4032,1898,2134,SMB
+545,2025-09-09,2025-09,"Kochi, Kerala",SBI,Finance,7,3425,1649,1776,SMB
+597,2025-09-10,2025-09,"Bhopal, Madhya Pradesh",TCS,Technology,1,3648,1693,1955,Mid-Market
+497,2025-09-12,2025-09,"Lucknow, Uttar Pradesh",L&T,Engineering,5,10318,5160,5158,SMB
+300,2025-09-12,2025-09,"Kolkata, West Bengal",HDFC Bank,Finance,10,31053,17712,13341,Enterprise
+280,2025-09-12,2025-09,"Kolkata, West Bengal",HDFC Bank,Finance,9,9314,4817,4497,SMB
+319,2025-09-13,2025-09,"Mumbai, Maharashtra",Bharti Airtel,Telecom,16,39094,19642,19452,Enterprise
+599,2025-09-13,2025-09,"Kolkata, West Bengal",Infosys,Technology,7,10623,5556,5067,Mid-Market
+21,2025-09-13,2025-09,"Jaipur, Rajasthan",HDFC Bank,Finance,6,4861,2812,2049,SMB
+434,2025-09-13,2025-09,"Bengaluru, Karnataka",SBI,Finance,2,2956,1767,1189,Enterprise
+164,2025-09-14,2025-09,"Chennai, Tamil Nadu",HUL,FMCG,9,35851,17528,18323,Enterprise
+243,2025-09-14,2025-09,"Chennai, Tamil Nadu",SBI,Finance,15,22891,10945,11946,Enterprise
+647,2025-09-15,2025-09,"Ahmedabad, Gujarat",HDFC Bank,Finance,8,24992,13580,11412,Enterprise
+13,2025-09-16,2025-09,"Amritsar, Punjab",Infosys,Technology,8,10855,5549,5306,Mid-Market
+65,2025-09-16,2025-09,"Mumbai, Maharashtra",SBI,Finance,10,9244,5268,3976,Mid-Market
+528,2025-09-16,2025-09,"Kolkata, West Bengal",TCS,Technology,12,41481,24870,16611,Mid-Market
+123,2025-09-17,2025-09,"Chennai, Tamil Nadu",HUL,FMCG,10,13291,7805,5486,SMB
+27,2025-09-17,2025-09,"Lucknow, Uttar Pradesh",ICICI Bank,Finance,5,3201,1651,1550,SMB
+499,2025-09-17,2025-09,"Bhopal, Madhya Pradesh",Reliance Industries,Energy,2,9247,4661,4586,Enterprise
+147,2025-09-17,2025-09,"Chennai, Tamil Nadu",TCS,Technology,11,21131,11116,10015,SMB
+472,2025-09-18,2025-09,"Kochi, Kerala",ITC Limited,FMCG,2,832,488,344,Mid-Market
+23,2025-09-19,2025-09,"Hyderabad, Telangana",Reliance Industries,Energy,1,1440,719,721,SMB
+691,2025-09-19,2025-09,"Lucknow, Uttar Pradesh",Bharti Airtel,Telecom,6,7483,3384,4099,Mid-Market
+184,2025-09-19,2025-09,"Ahmedabad, Gujarat",ICICI Bank,Finance,7,4717,2546,2171,SMB
+465,2025-09-19,2025-09,"Amritsar, Punjab",HUL,FMCG,12,39629,19392,20237,Enterprise
+644,2025-09-20,2025-09,"Hyderabad, Telangana",L&T,Engineering,5,33754,17944,15810,Enterprise
+155,2025-09-20,2025-09,"Kolkata, West Bengal",TCS,Technology,3,10599,6135,4464,Mid-Market
+596,2025-09-20,2025-09,"Jaipur, Rajasthan",SBI,Finance,9,4131,2189,1942,SMB
+642,2025-09-20,2025-09,"Bengaluru, Karnataka",HUL,FMCG,14,56112,25660,30452,Enterprise
+170,2025-09-21,2025-09,"Ahmedabad, Gujarat",L&T,Engineering,7,28273,15998,12275,Mid-Market
+371,2025-09-22,2025-09,"Kochi, Kerala",HUL,FMCG,9,39935,19676,20259,Enterprise
+323,2025-09-22,2025-09,"Mumbai, Maharashtra",Bharti Airtel,Telecom,12,16518,9199,7319,Mid-Market
+679,2025-09-22,2025-09,"Lucknow, Uttar Pradesh",HUL,FMCG,8,33228,15786,17442,Enterprise
+1,2025-09-22,2025-09,"Hyderabad, Telangana",ICICI Bank,Finance,11,10740,6404,4336,Mid-Market
+538,2025-09-23,2025-09,"Lucknow, Uttar Pradesh",TCS,Technology,3,9743,4746,4997,Mid-Market
+586,2025-09-23,2025-09,"Ahmedabad, Gujarat",Reliance Industries,Energy,5,23494,13250,10244,Enterprise
+631,2025-09-23,2025-09,"Mumbai, Maharashtra",Bharti Airtel,Telecom,6,9646,4976,4670,Mid-Market
+81,2025-09-24,2025-09,"Kolkata, West Bengal",TCS,Technology,3,6008,3343,2665,SMB
+614,2025-09-25,2025-09,"Kochi, Kerala",Reliance Industries,Energy,7,28552,12891,15661,Enterprise
+114,2025-09-25,2025-09,"Bhopal, Madhya Pradesh",L&T,Engineering,11,39063,22228,16835,Mid-Market
+399,2025-09-27,2025-09,"Bhopal, Madhya Pradesh",TCS,Technology,8,26555,14331,12224,Mid-Market
+132,2025-09-27,2025-09,"Kolkata, West Bengal",TCS,Technology,12,65022,29660,35362,Enterprise
+601,2025-09-27,2025-09,"Kolkata, West Bengal",Infosys,Technology,12,19792,9047,10745,Mid-Market
+112,2025-09-27,2025-09,"Hyderabad, Telangana",ICICI Bank,Finance,15,8760,4906,3854,SMB
+167,2025-09-28,2025-09,"Hyderabad, Telangana",HUL,FMCG,2,4344,2153,2191,Mid-Market
+629,2025-09-28,2025-09,"Hyderabad, Telangana",ITC Limited,FMCG,14,8265,4700,3565,Enterprise
+151,2025-10-01,2025-10,"Mumbai, Maharashtra",SBI,Finance,20,24357,13192,11165,Enterprise
+379,2025-10-01,2025-10,"New Delhi, Delhi",Infosys,Technology,17,22740,12534,10206,Mid-Market
+556,2025-10-01,2025-10,"Amritsar, Punjab",Bharti Airtel,Telecom,11,15686,7415,8271,Mid-Market
+227,2025-10-02,2025-10,"Lucknow, Uttar Pradesh",Infosys,Technology,11,14867,8671,6196,Mid-Market
+322,2025-10-02,2025-10,"Bhopal, Madhya Pradesh",Reliance Industries,Energy,2,9447,5073,4374,Enterprise
+304,2025-10-03,2025-10,"Chennai, Tamil Nadu",SBI,Finance,17,21157,11484,9673,Enterprise
+661,2025-10-03,2025-10,"Amritsar, Punjab",HUL,FMCG,9,23449,10769,12680,Mid-Market
+251,2025-10-03,2025-10,"Lucknow, Uttar Pradesh",Bharti Airtel,Telecom,11,8034,4134,3900,SMB
+491,2025-10-05,2025-10,"Amritsar, Punjab",L&T,Engineering,9,37746,20885,16861,Mid-Market
+524,2025-10-05,2025-10,"New Delhi, Delhi",Infosys,Technology,1,1326,615,711,Mid-Market
+490,2025-10-05,2025-10,"Bhopal, Madhya Pradesh",Infosys,Technology,12,21659,12588,9071,Mid-Market
+354,2025-10-05,2025-10,"New Delhi, Delhi",Reliance Industries,Energy,20,97621,46877,50744,Enterprise
+102,2025-10-06,2025-10,"Ahmedabad, Gujarat",TCS,Technology,12,47757,22093,25664,Mid-Market
+297,2025-10-06,2025-10,"Lucknow, Uttar Pradesh",ICICI Bank,Finance,15,18263,10109,8154,Mid-Market
+233,2025-10-06,2025-10,"Bhopal, Madhya Pradesh",TCS,Technology,9,18687,9554,9133,SMB
+152,2025-10-06,2025-10,"Lucknow, Uttar Pradesh",SBI,Finance,12,10946,5856,5090,Mid-Market
+250,2025-10-06,2025-10,"Bengaluru, Karnataka",SBI,Finance,9,4647,2770,1877,SMB
+515,2025-10-07,2025-10,"Amritsar, Punjab",L&T,Engineering,5,18033,9366,8667,Mid-Market
+449,2025-10-07,2025-10,"Mumbai, Maharashtra",ITC Limited,FMCG,14,3597,1801,1796,SMB
+561,2025-10-07,2025-10,"Chennai, Tamil Nadu",TCS,Technology,16,112298,55861,56437,Enterprise
+664,2025-10-07,2025-10,"New Delhi, Delhi",HDFC Bank,Finance,21,52089,25082,27007,Enterprise
+57,2025-10-08,2025-10,"Mumbai, Maharashtra",TCS,Technology,10,35835,18101,17734,Mid-Market
+341,2025-10-09,2025-10,"Bhopal, Madhya Pradesh",ICICI Bank,Finance,14,29874,17021,12853,Enterprise
+494,2025-10-09,2025-10,"Chennai, Tamil Nadu",L&T,Engineering,17,89541,47051,42490,Enterprise
+93,2025-10-09,2025-10,"Lucknow, Uttar Pradesh",L&T,Engineering,3,9227,5317,3910,Mid-Market
+313,2025-10-10,2025-10,"Chennai, Tamil Nadu",Bharti Airtel,Telecom,17,30401,14684,15717,Enterprise
+507,2025-10-10,2025-10,"Ahmedabad, Gujarat",HDFC Bank,Finance,13,12191,7195,4996,SMB
+216,2025-10-10,2025-10,"Chennai, Tamil Nadu",TCS,Technology,16,98194,58774,39420,Enterprise
+380,2025-10-11,2025-10,"Ahmedabad, Gujarat",SBI,Finance,7,6365,3309,3056,Mid-Market
+483,2025-10-12,2025-10,"Chennai, Tamil Nadu",L&T,Engineering,10,42727,21755,20972,Mid-Market
+122,2025-10-12,2025-10,"Amritsar, Punjab",SBI,Finance,7,3120,1468,1652,SMB
+464,2025-10-13,2025-10,"Chennai, Tamil Nadu",Bharti Airtel,Telecom,7,15540,8156,7384,Enterprise
+367,2025-10-13,2025-10,"Jaipur, Rajasthan",ICICI Bank,Finance,4,3796,2058,1738,Mid-Market
+318,2025-10-13,2025-10,"Jaipur, Rajasthan",TCS,Technology,10,40380,21054,19326,Mid-Market
+338,2025-10-14,2025-10,"Kochi, Kerala",Infosys,Technology,5,3846,1875,1971,SMB
+241,2025-10-14,2025-10,"Chennai, Tamil Nadu",ICICI Bank,Finance,16,17288,10058,7230,Mid-Market
+467,2025-10-15,2025-10,"Jaipur, Rajasthan",Bharti Airtel,Telecom,1,1851,1014,837,Enterprise
+226,2025-10-15,2025-10,"Chennai, Tamil Nadu",Reliance Industries,Energy,17,66514,33530,32984,Enterprise
+238,2025-10-15,2025-10,"Amritsar, Punjab",HUL,FMCG,13,19177,8780,10397,SMB
+8,2025-10-16,2025-10,"Jaipur, Rajasthan",HUL,FMCG,11,29834,14823,15011,Mid-Market
+84,2025-10-17,2025-10,"Kolkata, West Bengal",SBI,Finance,10,4747,2239,2508,SMB
+675,2025-10-19,2025-10,"Amritsar, Punjab",ICICI Bank,Finance,18,12559,7520,5039,SMB
+288,2025-10-19,2025-10,"Kochi, Kerala",TCS,Technology,6,12673,6212,6461,SMB
+554,2025-10-19,2025-10,"Amritsar, Punjab",ICICI Bank,Finance,16,21826,11330,10496,Mid-Market
+326,2025-10-19,2025-10,"Kochi, Kerala",L&T,Engineering,13,70839,34179,36660,Enterprise
+667,2025-10-20,2025-10,"New Delhi, Delhi",HDFC Bank,Finance,6,13846,7019,6827,Enterprise
+253,2025-10-20,2025-10,"Lucknow, Uttar Pradesh",Infosys,Technology,2,3550,2043,1507,Mid-Market
+61,2025-10-21,2025-10,"Mumbai, Maharashtra",HDFC Bank,Finance,19,27446,14880,12566,Mid-Market
+292,2025-10-22,2025-10,"Bengaluru, Karnataka",HDFC Bank,Finance,17,14123,6940,7183,SMB
+310,2025-10-23,2025-10,"Bhopal, Madhya Pradesh",TCS,Technology,5,11550,6018,5532,SMB
+273,2025-10-24,2025-10,"Amritsar, Punjab",Bharti Airtel,Telecom,14,32577,19353,13224,Enterprise
+308,2025-10-25,2025-10,"New Delhi, Delhi",L&T,Engineering,22,40177,22518,17659,SMB
+83,2025-10-25,2025-10,"Kolkata, West Bengal",ITC Limited,FMCG,2,794,474,320,Mid-Market
+505,2025-10-25,2025-10,"Bengaluru, Karnataka",Reliance Industries,Energy,8,35502,18713,16789,Enterprise
+3,2025-10-26,2025-10,"Amritsar, Punjab",Bharti Airtel,Telecom,10,12231,6521,5710,Mid-Market
+563,2025-10-26,2025-10,"Chennai, Tamil Nadu",L&T,Engineering,10,30414,14067,16347,Mid-Market
+143,2025-10-26,2025-10,"Lucknow, Uttar Pradesh",ICICI Bank,Finance,17,10229,5850,4379,SMB
+261,2025-10-27,2025-10,"Kochi, Kerala",Bharti Airtel,Telecom,3,5817,3469,2348,Enterprise
+85,2025-10-27,2025-10,"Lucknow, Uttar Pradesh",Infosys,Technology,12,19308,11412,7896,Mid-Market
+198,2025-10-27,2025-10,"Bhopal, Madhya Pradesh",Reliance Industries,Energy,11,17469,9120,8349,SMB
+320,2025-10-28,2025-10,"Lucknow, Uttar Pradesh",TCS,Technology,17,125185,73644,51541,Enterprise
+259,2025-10-28,2025-10,"Kolkata, West Bengal",ITC Limited,FMCG,8,1900,958,942,SMB
+452,2025-10-28,2025-10,"Chennai, Tamil Nadu",HUL,FMCG,7,31618,16046,15572,Enterprise
+22,2025-11-01,2025-11,"Amritsar, Punjab",ICICI Bank,Finance,10,6660,3580,3080,SMB
+178,2025-11-01,2025-11,"Ahmedabad, Gujarat",HUL,FMCG,9,21819,11559,10260,Mid-Market
+228,2025-11-01,2025-11,"Bhopal, Madhya Pradesh",Bharti Airtel,Telecom,2,3727,2023,1704,Enterprise
+211,2025-11-02,2025-11,"Lucknow, Uttar Pradesh",Reliance Industries,Energy,8,37115,16895,20220,Enterprise
+451,2025-11-02,2025-11,"Amritsar, Punjab",TCS,Technology,8,37320,19621,17699,Mid-Market
+36,2025-11-02,2025-11,"Amritsar, Punjab",L&T,Engineering,5,30513,17733,12780,Enterprise
+576,2025-11-02,2025-11,"Jaipur, Rajasthan",Reliance Industries,Energy,9,19990,9560,10430,Mid-Market
+435,2025-11-02,2025-11,"New Delhi, Delhi",ITC Limited,FMCG,15,11893,5992,5901,Enterprise
+670,2025-11-02,2025-11,"Jaipur, Rajasthan",Reliance Industries,Energy,6,25075,11977,13098,Enterprise
+53,2025-11-02,2025-11,"Mumbai, Maharashtra",Infosys,Technology,3,2831,1296,1535,SMB
+504,2025-11-03,2025-11,"Jaipur, Rajasthan",Reliance Industries,Energy,13,16350,9318,7032,SMB
+29,2025-11-04,2025-11,"Hyderabad, Telangana",Bharti Airtel,Telecom,13,30847,17437,13410,Enterprise
+531,2025-11-05,2025-11,"Amritsar, Punjab",HDFC Bank,Finance,2,5803,3481,2322,Enterprise
+69,2025-11-05,2025-11,"Bhopal, Madhya Pradesh",TCS,Technology,7,42701,23889,18812,Enterprise
+646,2025-11-05,2025-11,"Bengaluru, Karnataka",HDFC Bank,Finance,18,16969,8511,8458,SMB
+278,2025-11-05,2025-11,"Jaipur, Rajasthan",L&T,Engineering,5,29158,13765,15393,Enterprise
+444,2025-11-06,2025-11,"Hyderabad, Telangana",ICICI Bank,Finance,15,20609,9769,10840,Mid-Market
+581,2025-11-06,2025-11,"Hyderabad, Telangana",Reliance Industries,Energy,14,62112,31565,30547,Enterprise
+387,2025-11-06,2025-11,"Kochi, Kerala",Infosys,Technology,6,8536,3956,4580,Mid-Market
+103,2025-11-07,2025-11,"Kochi, Kerala",L&T,Engineering,12,25827,14577,11250,SMB
+511,2025-11-07,2025-11,"Hyderabad, Telangana",Infosys,Technology,4,5314,2427,2887,Mid-Market
+466,2025-11-08,2025-11,"Kolkata, West Bengal",L&T,Engineering,10,6279,35290,-29011,Enterprise
+328,2025-11-08,2025-11,"Hyderabad, Telangana",ICICI Bank,Finance,12,11933,6611,5322,Mid-Market
+28,2025-11-08,2025-11,"Mumbai, Maharashtra",Infosys,Technology,20,14452,7704,6748,SMB
+30,2025-11-09,2025-11,"Bengaluru, Karnataka",Bharti Airtel,Telecom,6,3710,1978,1732,SMB
+673,2025-11-09,2025-11,"Hyderabad, Telangana",Reliance Industries,Energy,9,27075,13174,13901,Mid-Market
+611,2025-11-10,2025-11,"Lucknow, Uttar Pradesh",SBI,Finance,12,5896,2934,2962,SMB
+660,2025-11-10,2025-11,"Lucknow, Uttar Pradesh",ITC Limited,FMCG,12,3141,1502,1639,SMB
+208,2025-11-11,2025-11,"Jaipur, Rajasthan",ITC Limited,FMCG,11,5594,3206,2388,Mid-Market
+215,2025-11-11,2025-11,"New Delhi, Delhi",HDFC Bank,Finance,18,25849,11965,13884,Mid-Market
+189,2025-11-12,2025-11,"Chennai, Tamil Nadu",Bharti Airtel,Telecom,9,12004,5628,6376,Mid-Market
+188,2025-11-12,2025-11,"New Delhi, Delhi",L&T,Engineering,18,66375,38899,27476,Mid-Market
+337,2025-11-12,2025-11,"Ahmedabad, Gujarat",ITC Limited,FMCG,17,12281,6919,5362,Enterprise
+33,2025-11-13,2025-11,"Bhopal, Madhya Pradesh",HUL,FMCG,11,50954,29758,21196,Enterprise
+710,2025-11-13,2025-11,"Bengaluru, Karnataka",ITC Limited,FMCG,15,3767,1906,1861,SMB
+390,2025-11-14,2025-11,"Kochi, Kerala",TCS,Technology,14,62380,30957,31423,Mid-Market
+375,2025-11-14,2025-11,"Mumbai, Maharashtra",TCS,Technology,21,122103,64178,57925,Enterprise
+541,2025-11-14,2025-11,"Chennai, Tamil Nadu",Bharti Airtel,Telecom,19,41586,23825,17761,Enterprise
+105,2025-11-14,2025-11,"Lucknow, Uttar Pradesh",ITC Limited,FMCG,9,2583,1389,1194,SMB
+175,2025-11-15,2025-11,"Ahmedabad, Gujarat",ICICI Bank,Finance,11,12388,5819,6569,Mid-Market
+39,2025-11-15,2025-11,"Bhopal, Madhya Pradesh",Bharti Airtel,Telecom,3,2513,1400,1113,SMB
+411,2025-11-15,2025-11,"Bengaluru, Karnataka",HUL,FMCG,2,2697,1496,1201,SMB
+632,2025-11-15,2025-11,"Kolkata, West Bengal",ITC Limited,FMCG,7,3223,1659,1564,Mid-Market
+525,2025-11-16,2025-11,"Ahmedabad, Gujarat",Infosys,Technology,5,6232,3684,2548,Mid-Market
+652,2025-11-18,2025-11,"Amritsar, Punjab",Bharti Airtel,Telecom,15,23713,13518,10195,Mid-Market
+555,2025-11-18,2025-11,"Jaipur, Rajasthan",HUL,FMCG,12,14082,7706,6376,SMB
+309,2025-11-19,2025-11,"Ahmedabad, Gujarat",SBI,Finance,15,8146,4547,3599,SMB
+666,2025-11-19,2025-11,"Kochi, Kerala",SBI,Finance,4,6212,3624,2588,Enterprise
+410,2025-11-20,2025-11,"Lucknow, Uttar Pradesh",HUL,FMCG,7,10025,5964,4061,SMB
+50,2025-11-20,2025-11,"Mumbai, Maharashtra",TCS,Technology,2,13211,7293,5918,Enterprise
+346,2025-11-20,2025-11,"Mumbai, Maharashtra",Reliance Industries,Energy,13,44651,25777,18874,Enterprise
+533,2025-11-20,2025-11,"New Delhi, Delhi",SBI,Finance,17,14792,7117,7675,Mid-Market
+587,2025-11-20,2025-11,"Chennai, Tamil Nadu",TCS,Technology,14,27151,14857,12294,SMB
+547,2025-11-21,2025-11,"Mumbai, Maharashtra",Reliance Industries,Energy,14,31300,14458,16842,Mid-Market
+635,2025-11-21,2025-11,"Amritsar, Punjab",HDFC Bank,Finance,13,17700,10237,7463,Mid-Market
+219,2025-11-21,2025-11,"Mumbai, Maharashtra",SBI,Finance,19,9482,4304,5178,SMB
+11,2025-11-22,2025-11,"Lucknow, Uttar Pradesh",ICICI Bank,Finance,3,2956,1626,1330,Mid-Market
+153,2025-11-22,2025-11,"Jaipur, Rajasthan",HUL,FMCG,7,22982,13086,9896,Enterprise
+221,2025-11-22,2025-11,"Bengaluru, Karnataka",L&T,Engineering,9,30185,15946,14239,Mid-Market
+55,2025-11-23,2025-11,"Lucknow, Uttar Pradesh",ITC Limited,FMCG,14,5441,2885,2556,Mid-Market
+447,2025-11-23,2025-11,"Amritsar, Punjab",Bharti Airtel,Telecom,13,8276,4063,4213,SMB
+522,2025-11-24,2025-11,"New Delhi, Delhi",Bharti Airtel,Telecom,22,24724,13430,11294,Mid-Market
+213,2025-11-24,2025-11,"Lucknow, Uttar Pradesh",SBI,Finance,2,1612,903,709,Mid-Market
+425,2025-11-24,2025-11,"Ahmedabad, Gujarat",TCS,Technology,13,32530,16441,16089,SMB
+138,2025-11-25,2025-11,"Jaipur, Rajasthan",Infosys,Technology,5,14176,6482,7694,Enterprise
+583,2025-11-26,2025-11,"Amritsar, Punjab",HUL,FMCG,19,25498,11487,14011,SMB
+602,2025-11-26,2025-11,"Mumbai, Maharashtra",HDFC Bank,Finance,14,31489,18578,12911,Enterprise
+659,2025-11-27,2025-11,"Lucknow, Uttar Pradesh",Bharti Airtel,Telecom,8,19705,10843,8862,Enterprise
+302,2025-11-27,2025-11,"Chennai, Tamil Nadu",ICICI Bank,Finance,9,4704,2231,2473,SMB
+649,2025-11-28,2025-11,"Ahmedabad, Gujarat",L&T,Engineering,10,22808,11313,11495,SMB
+88,2025-11-28,2025-11,"New Delhi, Delhi",TCS,Technology,6,24745,12312,12433,Mid-Market
+580,2025-11-28,2025-11,"Mumbai, Maharashtra",HUL,FMCG,19,22755,11223,11532,SMB
+704,2025-12-01,2025-12,"Ahmedabad, Gujarat",TCS,Technology,9,34140,16406,17734,Mid-Market
+201,2025-12-01,2025-12,"Mumbai, Maharashtra",Infosys,Technology,19,24941,14120,10821,Mid-Market
+468,2025-12-03,2025-12,"Bhopal, Madhya Pradesh",Infosys,Technology,8,21351,12255,9096,Enterprise
+685,2025-12-03,2025-12,"Ahmedabad, Gujarat",HDFC Bank,Finance,15,13926,6970,6956,SMB
+393,2025-12-03,2025-12,"Amritsar, Punjab",HDFC Bank,Finance,2,1811,886,925,SMB
+401,2025-12-04,2025-12,"New Delhi, Delhi",HUL,FMCG,6,22563,12142,10421,Enterprise
+551,2025-12-04,2025-12,"New Delhi, Delhi",HDFC Bank,Finance,15,13215,7512,5703,SMB
+229,2025-12-04,2025-12,"Chennai, Tamil Nadu",L&T,Engineering,16,32661,19580,13081,SMB
+149,2025-12-04,2025-12,"Lucknow, Uttar Pradesh",L&T,Engineering,10,61528,30208,31320,Enterprise
+383,2025-12-04,2025-12,"Ahmedabad, Gujarat",L&T,Engineering,12,26198,14593,11605,SMB
+196,2025-12-05,2025-12,"Bhopal, Madhya Pradesh",L&T,Engineering,5,10277,5379,4898,SMB
+136,2025-12-05,2025-12,"Mumbai, Maharashtra",TCS,Technology,12,44835,23076,21759,Mid-Market
+290,2025-12-07,2025-12,"Chennai, Tamil Nadu",ITC Limited,FMCG,19,13217,7601,5616,Enterprise
+422,2025-12-08,2025-12,"Chennai, Tamil Nadu",TCS,Technology,10,25449,11576,13873,SMB
+279,2025-12-08,2025-12,"Chennai, Tamil Nadu",Infosys,Technology,11,18055,8314,9741,Mid-Market
+476,2025-12-09,2025-12,"Amritsar, Punjab",Reliance Industries,Energy,11,40875,23672,17203,Enterprise
+256,2025-12-09,2025-12,"Ahmedabad, Gujarat",ITC Limited,FMCG,6,5101,2367,2734,Enterprise
+637,2025-12-11,2025-12,"New Delhi, Delhi",L&T,Engineering,14,22914,12527,10387,SMB
+702,2025-12-11,2025-12,"Amritsar, Punjab",TCS,Technology,15,50306,26184,24122,Mid-Market
+284,2025-12-11,2025-12,"Kolkata, West Bengal",Bharti Airtel,Telecom,14,22741,12326,10415,Mid-Market
+161,2025-12-12,2025-12,"Mumbai, Maharashtra",Bharti Airtel,Telecom,11,13280,6727,6553,Mid-Market
+373,2025-12-13,2025-12,"Bhopal, Madhya Pradesh",SBI,Finance,5,4980,2253,2727,Mid-Market
+369,2025-12-13,2025-12,"Ahmedabad, Gujarat",Infosys,Technology,8,6776,3652,3124,SMB
+183,2025-12-13,2025-12,"Amritsar, Punjab",TCS,Technology,13,49754,29269,20485,Mid-Market
+717,2025-12-14,2025-12,"Amritsar, Punjab",Reliance Industries,Energy,5,11579,6267,5312,Mid-Market
+689,2025-12-15,2025-12,"Jaipur, Rajasthan",HUL,FMCG,2,7600,4215,3385,Enterprise
+333,2025-12-15,2025-12,"Jaipur, Rajasthan",ICICI Bank,Finance,7,7987,4746,3241,Mid-Market
+713,2025-12-15,2025-12,"Bhopal, Madhya Pradesh",SBI,Finance,6,4498,2608,1890,Mid-Market
+469,2025-12-16,2025-12,"Bengaluru, Karnataka",Bharti Airtel,Telecom,18,33655,19820,13835,Enterprise
+316,2025-12-16,2025-12,"Ahmedabad, Gujarat",SBI,Finance,14,7418,3578,3840,SMB
+177,2025-12-16,2025-12,"Bhopal, Madhya Pradesh",HDFC Bank,Finance,1,2297,1349,948,Enterprise
+91,2025-12-16,2025-12,"Chennai, Tamil Nadu",ICICI Bank,Finance,8,9284,5203,4081,Mid-Market
+312,2025-12-17,2025-12,"New Delhi, Delhi",Bharti Airtel,Telecom,21,14572,8240,6332,SMB
+388,2025-12-17,2025-12,"Mumbai, Maharashtra",HDFC Bank,Finance,17,54240,31962,22278,Enterprise
+186,2025-12-17,2025-12,"Mumbai, Maharashtra",HUL,FMCG,20,55192,33047,22145,Mid-Market
+266,2025-12-18,2025-12,"Bhopal, Madhya Pradesh",L&T,Engineering,11,41048,19597,21451,Mid-Market
+24,2025-12-19,2025-12,"Bengaluru, Karnataka",Bharti Airtel,Telecom,13,24829,14618,10211,Enterprise
+274,2025-12-20,2025-12,"New Delhi, Delhi",SBI,Finance,20,16836,9436,7400,Mid-Market
+282,2025-12-21,2025-12,"Chennai, Tamil Nadu",HUL,FMCG,7,8862,4161,4701,SMB
+10,2025-12-24,2025-12,"Chennai, Tamil Nadu",L&T,Engineering,16,99988,55570,44418,Enterprise
+190,2025-12-24,2025-12,"Bengaluru, Karnataka",Infosys,Technology,14,12450,5639,6811,SMB
+624,2025-12-25,2025-12,"Kochi, Kerala",Bharti Airtel,Telecom,14,10760,5741,5019,SMB
+608,2025-12-26,2025-12,"Lucknow, Uttar Pradesh",TCS,Technology,14,48573,22612,25961,Mid-Market
+534,2025-12-26,2025-12,"Lucknow, Uttar Pradesh",ITC Limited,FMCG,12,2947,1468,1479,SMB
+19,2025-12-27,2025-12,"New Delhi, Delhi",HUL,FMCG,7,20792,11785,9007,Mid-Market
+628,2025-12-27,2025-12,"Amritsar, Punjab",Reliance Industries,Energy,12,14031,6387,7644,SMB
+394,2025-12-28,2025-12,"New Delhi, Delhi",L&T,Engineering,21,70423,41131,29292,Mid-Market
+293,2025-12-28,2025-12,"Lucknow, Uttar Pradesh",HDFC Bank,Finance,8,19480,11032,8448,Enterprise
+638,2025-12-28,2025-12,"Jaipur, Rajasthan",Reliance Industries,Energy,7,20544,11344,9200,Mid-Market
+688,2026-01-03,2026-01,"Bhopal, Madhya Pradesh",Bharti Airtel,Telecom,8,20353,9849,10504,Enterprise
+473,2026-01-03,2026-01,"New Delhi, Delhi",ICICI Bank,Finance,16,9820,5402,4418,SMB
+668,2026-01-04,2026-01,"Lucknow, Uttar Pradesh",L&T,Engineering,8,27118,13609,13509,Mid-Market
+298,2026-01-04,2026-01,"Bhopal, Madhya Pradesh",TCS,Technology,4,18533,9023,9510,Mid-Market
+612,2026-01-05,2026-01,"New Delhi, Delhi",HDFC Bank,Finance,11,17175,8579,8596,Mid-Market
+480,2026-01-06,2026-01,"Kolkata, West Bengal",HDFC Bank,Finance,3,5660,2715,2945,Mid-Market
+260,2026-01-06,2026-01,"New Delhi, Delhi",TCS,Technology,2,14129,7303,6826,Enterprise
+225,2026-01-06,2026-01,"Ahmedabad, Gujarat",Bharti Airtel,Telecom,2,3880,1992,1888,Enterprise
+131,2026-01-06,2026-01,"Chennai, Tamil Nadu",SBI,Finance,9,14194,7478,6716,Enterprise
+45,2026-01-07,2026-01,"New Delhi, Delhi",SBI,Finance,15,7202,3686,3516,SMB
+141,2026-01-07,2026-01,"Bengaluru, Karnataka",SBI,Finance,13,14175,8193,5982,Enterprise
+520,2026-01-08,2026-01,"Bhopal, Madhya Pradesh",ICICI Bank,Finance,5,6320,3278,3042,Mid-Market
+698,2026-01-08,2026-01,"Ahmedabad, Gujarat",Reliance Industries,Energy,9,19484,11091,8393,Mid-Market
+699,2026-01-08,2026-01,"New Delhi, Delhi",Bharti Airtel,Telecom,11,8598,5106,3492,SMB
+639,2026-01-08,2026-01,"Lucknow, Uttar Pradesh",HUL,FMCG,12,35668,20966,14702,Mid-Market
+623,2026-01-10,2026-01,"Ahmedabad, Gujarat",Bharti Airtel,Telecom,3,6623,3066,3557,Enterprise
+154,2026-01-11,2026-01,"Lucknow, Uttar Pradesh",ICICI Bank,Finance,2,2652,1350,1302,Mid-Market
+529,2026-01-11,2026-01,"Jaipur, Rajasthan",Bharti Airtel,Telecom,1,2535,1356,1179,Enterprise
+432,2026-01-12,2026-01,"Ahmedabad, Gujarat",Bharti Airtel,Telecom,4,8286,3915,4371,Enterprise
+275,2026-01-13,2026-01,"Lucknow, Uttar Pradesh",HDFC Bank,Finance,2,2974,1617,1357,Mid-Market
+139,2026-01-13,2026-01,"Kochi, Kerala",ITC Limited,FMCG,1,622,365,257,Enterprise
+456,2026-01-14,2026-01,"Amritsar, Punjab",ITC Limited,FMCG,1,843,497,346,Enterprise
+487,2026-01-14,2026-01,"Ahmedabad, Gujarat",SBI,Finance,7,10547,5925,4622,Enterprise
+101,2026-01-14,2026-01,"Bhopal, Madhya Pradesh",TCS,Technology,9,47489,23028,24461,Enterprise
+60,2026-01-14,2026-01,"Hyderabad, Telangana",HDFC Bank,Finance,7,6795,3351,3444,SMB
+58,2026-01-15,2026-01,"New Delhi, Delhi",ITC Limited,FMCG,7,5414,2677,2737,Enterprise
+187,2026-01-15,2026-01,"Amritsar, Punjab",Bharti Airtel,Telecom,14,29019,16273,12746,Enterprise
+636,2026-01-15,2026-01,"Hyderabad, Telangana",Infosys,Technology,11,29011,16354,12657,Enterprise
+66,2026-01-15,2026-01,"Kolkata, West Bengal",HDFC Bank,Finance,10,14366,6717,7649,Mid-Market
+331,2026-01-16,2026-01,"Mumbai, Maharashtra",ITC Limited,FMCG,8,2077,1223,854,SMB
+426,2026-01-16,2026-01,"Lucknow, Uttar Pradesh",Bharti Airtel,Telecom,3,5476,3062,2414,Enterprise
+430,2026-01-17,2026-01,"Amritsar, Punjab",HUL,FMCG,7,32377,17800,14577,Enterprise
+404,2026-01-17,2026-01,"Bhopal, Madhya Pradesh",Bharti Airtel,Telecom,3,2127,1101,1026,SMB
+90,2026-01-17,2026-01,"Jaipur, Rajasthan",SBI,Finance,6,4687,2662,2025,Mid-Market
+294,2026-01-18,2026-01,"Amritsar, Punjab",SBI,Finance,12,8978,4045,4933,Mid-Market
+348,2026-01-18,2026-01,"Kochi, Kerala",TCS,Technology,3,22098,11765,10333,Enterprise
+514,2026-01-18,2026-01,"Mumbai, Maharashtra",L&T,Engineering,16,35285,18340,16945,SMB
+197,2026-01-18,2026-01,"Amritsar, Punjab",Infosys,Technology,13,12643,7288,5355,SMB
+15,2026-01-19,2026-01,"Bengaluru, Karnataka",SBI,Finance,10,8100,4634,3466,Mid-Market
+619,2026-01-19,2026-01,"Kochi, Kerala",Reliance Industries,Energy,7,21225,12346,8879,Mid-Market
+693,2026-01-19,2026-01,"Amritsar, Punjab",Bharti Airtel,Telecom,12,16802,7907,8895,Mid-Market
+327,2026-01-20,2026-01,"Hyderabad, Telangana",HUL,FMCG,8,29673,15819,13854,Enterprise
+195,2026-01-20,2026-01,"Lucknow, Uttar Pradesh",Reliance Industries,Energy,11,30087,15542,14545,Mid-Market
+458,2026-01-20,2026-01,"Chennai, Tamil Nadu",Infosys,Technology,3,2250,1197,1053,SMB
+486,2026-01-21,2026-01,"Lucknow, Uttar Pradesh",Infosys,Technology,8,11935,6084,5851,Mid-Market
+74,2026-01-21,2026-01,"Amritsar, Punjab",SBI,Finance,15,23072,11364,11708,Enterprise
+68,2026-01-21,2026-01,"Kochi, Kerala",L&T,Engineering,4,7666,3811,3855,SMB
+97,2026-01-22,2026-01,"Kolkata, West Bengal",Infosys,Technology,8,6412,3501,2911,SMB
+272,2026-01-23,2026-01,"Amritsar, Punjab",ITC Limited,FMCG,12,5269,2875,2394,Mid-Market
+281,2026-01-23,2026-01,"Ahmedabad, Gujarat",HDFC Bank,Finance,3,4977,2532,2445,Mid-Market
+206,2026-01-23,2026-01,"Hyderabad, Telangana",Reliance Industries,Energy,14,20339,9442,10897,SMB
+134,2026-01-24,2026-01,"Bengaluru, Karnataka",Bharti Airtel,Telecom,2,2936,1412,1524,Mid-Market
+99,2026-01-24,2026-01,"Bhopal, Madhya Pradesh",HUL,FMCG,8,13159,6201,6958,SMB
+446,2026-01-24,2026-01,"Lucknow, Uttar Pradesh",ITC Limited,FMCG,8,3915,2138,1777,Mid-Market
+94,2026-01-24,2026-01,"Mumbai, Maharashtra",Reliance Industries,Energy,6,22060,10965,11095,Enterprise
+285,2026-01-25,2026-01,"Amritsar, Punjab",HUL,FMCG,7,14825,6706,8119,Mid-Market
+270,2026-01-26,2026-01,"Kolkata, West Bengal",HUL,FMCG,7,25299,13804,11495,Enterprise
+218,2026-01-27,2026-01,"Kochi, Kerala",ICICI Bank,Finance,3,5873,2897,2976,Enterprise
+332,2026-01-27,2026-01,"Kolkata, West Bengal",HUL,FMCG,7,19236,8863,10373,Mid-Market
+656,2026-01-28,2026-01,"Chennai, Tamil Nadu",ICICI Bank,Finance,1,548,266,282,SMB
+128,2026-02-01,2026-02,"Ahmedabad, Gujarat",L&T,Engineering,5,25540,14842,10698,Enterprise
+119,2026-02-01,2026-02,"Amritsar, Punjab",ICICI Bank,Finance,10,5717,3303,2414,SMB
+109,2026-02-01,2026-02,"New Delhi, Delhi",HDFC Bank,Finance,11,34995,19004,15991,Enterprise
+125,2026-02-01,2026-02,"Ahmedabad, Gujarat",ICICI Bank,Finance,5,3079,1828,1251,SMB
+263,2026-02-02,2026-02,"New Delhi, Delhi",TCS,Technology,4,9007,5285,3722,SMB
+396,2026-02-02,2026-02,"Bengaluru, Karnataka",ITC Limited,FMCG,9,3929,2253,1676,Mid-Market
+488,2026-02-02,2026-02,"New Delhi, Delhi",Bharti Airtel,Telecom,15,9774,5252,4522,SMB
+577,2026-02-03,2026-02,"Amritsar, Punjab",Bharti Airtel,Telecom,10,23593,14101,9492,Enterprise
+40,2026-02-03,2026-02,"Jaipur, Rajasthan",L&T,Engineering,1,6837,3484,3353,Enterprise
+570,2026-02-04,2026-02,"Kolkata, West Bengal",HDFC Bank,Finance,1,763,425,338,SMB
+437,2026-02-04,2026-02,"New Delhi, Delhi",SBI,Finance,14,12893,7527,5366,Mid-Market
+589,2026-02-05,2026-02,"Mumbai, Maharashtra",TCS,Technology,5,18849,9392,9457,Mid-Market
+86,2026-02-05,2026-02,"Bengaluru, Karnataka",ICICI Bank,Finance,6,6861,3210,3651,Mid-Market
+169,2026-02-05,2026-02,"Mumbai, Maharashtra",HDFC Bank,Finance,14,24274,13599,10675,Mid-Market
+222,2026-02-05,2026-02,"Ahmedabad, Gujarat",ICICI Bank,Finance,9,8676,3905,4771,Mid-Market
+400,2026-02-06,2026-02,"Amritsar, Punjab",Reliance Industries,Energy,8,30509,16762,13747,Enterprise
+47,2026-02-07,2026-02,"Ahmedabad, Gujarat",HDFC Bank,Finance,11,8635,3971,4664,SMB
+582,2026-02-08,2026-02,"Lucknow, Uttar Pradesh",SBI,Finance,2,3130,1766,1364,Enterprise
+513,2026-02-08,2026-02,"Amritsar, Punjab",SBI,Finance,14,17295,9544,7751,Enterprise
+549,2026-02-08,2026-02,"Kochi, Kerala",ITC Limited,FMCG,2,463,224,239,SMB
+594,2026-02-09,2026-02,"Mumbai, Maharashtra",Reliance Industries,Energy,6,14118,6752,7366,Mid-Market
+368,2026-02-09,2026-02,"New Delhi, Delhi",Infosys,Technology,3,3721,1813,1908,Mid-Market
+127,2026-02-10,2026-02,"Kochi, Kerala",HUL,FMCG,9,37542,20573,16969,Enterprise
+482,2026-02-10,2026-02,"Jaipur, Rajasthan",HUL,FMCG,6,9413,5638,3775,SMB
+236,2026-02-11,2026-02,"Ahmedabad, Gujarat",HUL,FMCG,5,10654,5059,5595,Mid-Market
+31,2026-02-11,2026-02,"Ahmedabad, Gujarat",L&T,Engineering,5,21545,10635,10910,Mid-Market
+517,2026-02-11,2026-02,"Hyderabad, Telangana",Reliance Industries,Energy,6,24607,11978,12629,Enterprise
+176,2026-02-11,2026-02,"Bengaluru, Karnataka",TCS,Technology,7,18013,8547,9466,SMB
+526,2026-02-12,2026-02,"Bengaluru, Karnataka",ITC Limited,FMCG,3,2564,1391,1173,Enterprise
+54,2026-02-12,2026-02,"Bhopal, Madhya Pradesh",Bharti Airtel,Telecom,9,22671,13533,9138,Enterprise
+701,2026-02-12,2026-02,"Lucknow, Uttar Pradesh",HDFC Bank,Finance,5,4802,2319,2483,SMB
+622,2026-02-13,2026-02,"Hyderabad, Telangana",Reliance Industries,Energy,1,1636,947,689,SMB
+249,2026-02-13,2026-02,"Bhopal, Madhya Pradesh",SBI,Finance,2,814,408,406,SMB
+617,2026-02-13,2026-02,"Bengaluru, Karnataka",HDFC Bank,Finance,10,10908,4954,5954,SMB
+460,2026-02-13,2026-02,"Bengaluru, Karnataka",HUL,FMCG,13,20276,11044,9232,SMB
+245,2026-02-14,2026-02,"Chennai, Tamil Nadu",SBI,Finance,9,7343,3711,3632,Mid-Market
+52,2026-02-14,2026-02,"Chennai, Tamil Nadu",L&T,Engineering,4,24158,12379,11779,Enterprise
+100,2026-02-15,2026-02,"Kolkata, West Bengal",L&T,Engineering,1,4032,2076,1956,Mid-Market
+220,2026-02-15,2026-02,"Mumbai, Maharashtra",HUL,FMCG,8,18318,9393,8925,Mid-Market
+641,2026-02-15,2026-02,"Hyderabad, Telangana",L&T,Engineering,6,12155,6257,5898,SMB
+269,2026-02-15,2026-02,"Mumbai, Maharashtra",SBI,Finance,16,7353,3836,3517,SMB
+317,2026-02-15,2026-02,"New Delhi, Delhi",ITC Limited,FMCG,5,1017,603,414,SMB
+295,2026-02-16,2026-02,"New Delhi, Delhi",HUL,FMCG,4,5583,3190,2393,SMB
+343,2026-02-18,2026-02,"New Delhi, Delhi",ICICI Bank,Finance,6,3565,1672,1893,SMB
+461,2026-02-18,2026-02,"Hyderabad, Telangana",Bharti Airtel,Telecom,1,1603,862,741,Mid-Market
+496,2026-02-19,2026-02,"New Delhi, Delhi",ICICI Bank,Finance,13,26629,12528,14101,Enterprise
+12,2026-02-19,2026-02,"Kolkata, West Bengal",L&T,Engineering,9,34772,18534,16238,Mid-Market
+711,2026-02-19,2026-02,"Bengaluru, Karnataka",L&T,Engineering,8,32982,17371,15611,Mid-Market
+382,2026-02-21,2026-02,"Mumbai, Maharashtra",SBI,Finance,3,2268,1274,994,Mid-Market
+194,2026-02-21,2026-02,"Ahmedabad, Gujarat",Infosys,Technology,5,8993,4585,4408,Mid-Market
+237,2026-02-21,2026-02,"Bhopal, Madhya Pradesh",Infosys,Technology,6,5513,2693,2820,SMB
+137,2026-02-22,2026-02,"Kolkata, West Bengal",L&T,Engineering,4,13257,6919,6338,Mid-Market
+305,2026-02-22,2026-02,"Hyderabad, Telangana",TCS,Technology,13,90212,46565,43647,Enterprise
+571,2026-02-22,2026-02,"Lucknow, Uttar Pradesh",L&T,Engineering,10,35021,17352,17669,Mid-Market
+477,2026-02-24,2026-02,"Kochi, Kerala",HUL,FMCG,12,27110,15988,11122,Mid-Market
+546,2026-02-24,2026-02,"Bhopal, Madhya Pradesh",ITC Limited,FMCG,8,5986,2913,3073,Enterprise
+448,2026-02-24,2026-02,"Lucknow, Uttar Pradesh",HUL,FMCG,9,10527,5672,4855,SMB
+493,2026-02-25,2026-02,"Ahmedabad, Gujarat",HDFC Bank,Finance,9,17838,8688,9150,Mid-Market
+645,2026-02-25,2026-02,"Kolkata, West Bengal",HDFC Bank,Finance,5,13338,7998,5340,Enterprise
+439,2026-02-27,2026-02,"Lucknow, Uttar Pradesh",Bharti Airtel,Telecom,5,3807,1991,1816,SMB
+495,2026-02-28,2026-02,"New Delhi, Delhi",Reliance Industries,Energy,9,26392,13282,13110,Mid-Market
+271,2026-03-02,2026-03,"Hyderabad, Telangana",HUL,FMCG,14,55922,25670,30252,Enterprise
+115,2026-03-03,2026-03,"Chennai, Tamil Nadu",SBI,Finance,15,14148,6445,7703,Mid-Market
+64,2026-03-03,2026-03,"Ahmedabad, Gujarat",ITC Limited,FMCG,2,942,448,494,Mid-Market
+46,2026-03-04,2026-03,"New Delhi, Delhi",HUL,FMCG,13,37346,19348,17998,Mid-Market
+714,2026-03-05,2026-03,"New Delhi, Delhi",HDFC Bank,Finance,5,4725,2506,2219,SMB
+598,2026-03-05,2026-03,"Chennai, Tamil Nadu",L&T,Engineering,10,35644,16521,19123,Mid-Market
+144,2026-03-05,2026-03,"Ahmedabad, Gujarat",SBI,Finance,9,3708,1898,1810,SMB
+179,2026-03-06,2026-03,"Kochi, Kerala",HUL,FMCG,10,39840,18841,20999,Enterprise
+657,2026-03-06,2026-03,"Ahmedabad, Gujarat",HDFC Bank,Finance,5,8768,5116,3652,Mid-Market
+455,2026-03-06,2026-03,"Jaipur, Rajasthan",L&T,Engineering,1,2162,1281,881,SMB
+681,2026-03-06,2026-03,"Kolkata, West Bengal",TCS,Technology,7,37710,21025,16685,Enterprise
+584,2026-03-07,2026-03,"Mumbai, Maharashtra",HDFC Bank,Finance,3,7608,4223,3385,Enterprise
+489,2026-03-08,2026-03,"Amritsar, Punjab",ITC Limited,FMCG,11,4503,2371,2132,Mid-Market
+108,2026-03-08,2026-03,"Mumbai, Maharashtra",Bharti Airtel,Telecom,8,5565,3003,2562,SMB
+301,2026-03-08,2026-03,"Hyderabad, Telangana",HDFC Bank,Finance,3,9427,4810,4617,Enterprise
+145,2026-03-09,2026-03,"Amritsar, Punjab",Reliance Industries,Energy,6,7075,3359,3716,SMB
+558,2026-03-09,2026-03,"New Delhi, Delhi",Reliance Industries,Energy,8,18455,10330,8125,Mid-Market
+307,2026-03-09,2026-03,"Kolkata, West Bengal",TCS,Technology,7,15392,8271,7121,SMB
+267,2026-03-09,2026-03,"Chennai, Tamil Nadu",Bharti Airtel,Telecom,7,13707,7652,6055,Enterprise
+56,2026-03-10,2026-03,"Lucknow, Uttar Pradesh",HUL,FMCG,7,9277,5064,4213,SMB
+510,2026-03-10,2026-03,"Bhopal, Madhya Pradesh",Reliance Industries,Energy,1,2720,1272,1448,Mid-Market
+157,2026-03-11,2026-03,"New Delhi, Delhi",SBI,Finance,14,20844,11161,9683,Enterprise
+409,2026-03-11,2026-03,"Chennai, Tamil Nadu",TCS,Technology,10,21009,10542,10467,SMB
+651,2026-03-11,2026-03,"Bengaluru, Karnataka",L&T,Engineering,12,36938,20864,16074,Mid-Market
+200,2026-03-11,2026-03,"New Delhi, Delhi",HDFC Bank,Finance,16,48915,23242,25673,Enterprise
+381,2026-03-11,2026-03,"Bengaluru, Karnataka",L&T,Engineering,4,27104,13589,13515,Enterprise
+438,2026-03-11,2026-03,"Amritsar, Punjab",HDFC Bank,Finance,9,22324,11150,11174,Enterprise
+335,2026-03-13,2026-03,"New Delhi, Delhi",ITC Limited,FMCG,2,927,438,489,Mid-Market
+199,2026-03-13,2026-03,"Jaipur, Rajasthan",HDFC Bank,Finance,3,4574,2460,2114,Mid-Market
+471,2026-03-13,2026-03,"Kochi, Kerala",Infosys,Technology,7,16417,9278,7139,Enterprise
+566,2026-03-13,2026-03,"Chennai, Tamil Nadu",Reliance Industries,Energy,5,6545,3643,2902,SMB
+42,2026-03-14,2026-03,"Mumbai, Maharashtra",SBI,Finance,12,8566,4035,4531,Mid-Market
+26,2026-03-14,2026-03,"Amritsar, Punjab",Reliance Industries,Energy,8,33481,19776,13705,Enterprise
+142,2026-03-15,2026-03,"Hyderabad, Telangana",ICICI Bank,Finance,12,25179,12290,12889,Enterprise
+92,2026-03-16,2026-03,"Kochi, Kerala",TCS,Technology,7,15480,8823,6657,SMB
+662,2026-03-16,2026-03,"Amritsar, Punjab",Reliance Industries,Energy,13,55315,27186,28129,Enterprise
+44,2026-03-18,2026-03,"Amritsar, Punjab",L&T,Engineering,3,19853,11306,8547,Enterprise
+181,2026-03-18,2026-03,"Mumbai, Maharashtra",ITC Limited,FMCG,4,2097,1081,1016,Mid-Market
+104,2026-03-18,2026-03,"Mumbai, Maharashtra",ITC Limited,FMCG,10,4237,2443,1794,Mid-Market
+527,2026-03-18,2026-03,"Lucknow, Uttar Pradesh",HUL,FMCG,13,15986,8687,7299,SMB
+358,2026-03-19,2026-03,"Jaipur, Rajasthan",ITC Limited,FMCG,8,6547,3410,3137,Enterprise
+329,2026-03-19,2026-03,"Lucknow, Uttar Pradesh",Bharti Airtel,Telecom,6,7906,3660,4246,Mid-Market
+567,2026-03-19,2026-03,"Mumbai, Maharashtra",ICICI Bank,Finance,4,4925,2416,2509,Mid-Market
+416,2026-03-20,2026-03,"Jaipur, Rajasthan",Infosys,Technology,1,2796,1578,1218,Enterprise
+613,2026-03-20,2026-03,"Ahmedabad, Gujarat",Bharti Airtel,Telecom,7,10984,5002,5982,Mid-Market
+678,2026-03-21,2026-03,"Amritsar, Punjab",ITC Limited,FMCG,16,3593,1999,1594,SMB
+111,2026-03-22,2026-03,"Kolkata, West Bengal",L&T,Engineering,9,51712,27560,24152,Enterprise
+117,2026-03-22,2026-03,"Mumbai, Maharashtra",L&T,Engineering,14,23435,11370,12065,SMB
+687,2026-03-23,2026-03,"Kolkata, West Bengal",ITC Limited,FMCG,9,3410,1922,1488,Mid-Market
+78,2026-03-23,2026-03,"Hyderabad, Telangana",HUL,FMCG,4,6281,2880,3401,SMB
+224,2026-03-24,2026-03,"Kolkata, West Bengal",L&T,Engineering,1,1801,968,833,SMB
+287,2026-03-24,2026-03,"Bhopal, Madhya Pradesh",TCS,Technology,9,22367,13402,8965,SMB
+604,2026-03-25,2026-03,"Bengaluru, Karnataka",Reliance Industries,Energy,6,20519,10569,9950,Enterprise
+350,2026-03-25,2026-03,"Kolkata, West Bengal",SBI,Finance,6,7632,3691,3941,Enterprise
+700,2026-03-25,2026-03,"Lucknow, Uttar Pradesh",Infosys,Technology,10,7532,3709,3823,SMB
+265,2026-03-25,2026-03,"Hyderabad, Telangana",HUL,FMCG,2,7222,3724,3498,Enterprise
+606,2026-03-25,2026-03,"Lucknow, Uttar Pradesh",SBI,Finance,13,15974,7251,8723,Enterprise
+314,2026-03-26,2026-03,"Jaipur, Rajasthan",Infosys,Technology,5,6322,3175,3147,Mid-Market
+658,2026-03-26,2026-03,"Hyderabad, Telangana",SBI,Finance,6,2412,1201,1211,SMB
+615,2026-03-26,2026-03,"Lucknow, Uttar Pradesh",ICICI Bank,Finance,4,8423,4955,3468,Enterprise
+126,2026-03-27,2026-03,"Amritsar, Punjab",SBI,Finance,5,4835,2346,2489,Mid-Market
+544,2026-03-27,2026-03,"Lucknow, Uttar Pradesh",HUL,FMCG,9,40308,23107,17201,Enterprise
+562,2026-03-27,2026-03,"Chennai, Tamil Nadu",ICICI Bank,Finance,9,12054,7006,5048,Mid-Market
+239,2026-03-27,2026-03,"Kochi, Kerala",Infosys,Technology,8,15810,7205,8605,Enterprise
+355,2026-03-27,2026-03,"Lucknow, Uttar Pradesh",Reliance Industries,Energy,13,44450,25089,19361,Enterprise
+421,2026-03-28,2026-03,"Amritsar, Punjab",Reliance Industries,Energy,4,9908,4885,5023,Mid-Market
+568,2026-03-28,2026-03,"Ahmedabad, Gujarat",Bharti Airtel,Telecom,5,10218,5294,4924,Enterprise
+71,2026-03-28,2026-03,"Mumbai, Maharashtra",ITC Limited,FMCG,3,844,460,384,SMB
+600,2026-04-01,2026-04,"Bhopal, Madhya Pradesh",Infosys,Technology,6,4984,2262,2722,SMB
+663,2026-04-01,2026-04,"Bengaluru, Karnataka",L&T,Engineering,2,8066,4053,4013,Mid-Market
+351,2026-04-02,2026-04,"Bengaluru, Karnataka",Infosys,Technology,1,1487,812,675,Mid-Market
+67,2026-04-03,2026-04,"Kolkata, West Bengal",Bharti Airtel,Telecom,10,7997,3998,3999,SMB
+336,2026-04-03,2026-04,"Bhopal, Madhya Pradesh",HUL,FMCG,7,26355,14396,11959,Enterprise
+118,2026-04-03,2026-04,"Hyderabad, Telangana",HDFC Bank,Finance,1,929,512,417,SMB
+535,2026-04-03,2026-04,"Kochi, Kerala",HDFC Bank,Finance,14,21033,12035,8998,Mid-Market
+276,2026-04-04,2026-04,"Jaipur, Rajasthan",HDFC Bank,Finance,3,2360,1400,960,SMB
+349,2026-04-05,2026-04,"Kochi, Kerala",HDFC Bank,Finance,10,9589,5686,3903,SMB
+462,2026-04-05,2026-04,"Amritsar, Punjab",TCS,Technology,1,4004,2106,1898,Mid-Market
+17,2026-04-05,2026-04,"Kochi, Kerala",SBI,Finance,10,4525,2294,2231,SMB
+516,2026-04-06,2026-04,"Amritsar, Punjab",ITC Limited,FMCG,11,2887,1416,1471,SMB
+512,2026-04-06,2026-04,"Kochi, Kerala",HDFC Bank,Finance,1,757,404,353,SMB
+352,2026-04-07,2026-04,"Hyderabad, Telangana",Bharti Airtel,Telecom,12,9735,4530,5205,SMB
+479,2026-04-07,2026-04,"Bhopal, Madhya Pradesh",Reliance Industries,Energy,10,27551,14550,13001,Mid-Market
+415,2026-04-07,2026-04,"Bengaluru, Karnataka",L&T,Engineering,7,12467,6244,6223,SMB
+124,2026-04-07,2026-04,"Kolkata, West Bengal",Infosys,Technology,5,10171,4885,5286,Enterprise
+20,2026-04-08,2026-04,"Jaipur, Rajasthan",ITC Limited,FMCG,3,1146,670,476,Mid-Market
+339,2026-04-08,2026-04,"Hyderabad, Telangana",SBI,Finance,15,7000,3820,3180,SMB
+210,2026-04-08,2026-04,"Bengaluru, Karnataka",SBI,Finance,2,802,425,377,SMB
+247,2026-04-09,2026-04,"Jaipur, Rajasthan",L&T,Engineering,6,34791,19257,15534,Enterprise
+98,2026-04-10,2026-04,"Mumbai, Maharashtra",Bharti Airtel,Telecom,10,19042,9042,10000,Enterprise
+470,2026-04-11,2026-04,"Mumbai, Maharashtra",HDFC Bank,Finance,2,1633,735,898,SMB
+519,2026-04-11,2026-04,"Hyderabad, Telangana",Infosys,Technology,12,27236,15353,11883,Enterprise
+484,2026-04-12,2026-04,"Lucknow, Uttar Pradesh",SBI,Finance,4,6073,3094,2979,Enterprise
+405,2026-04-12,2026-04,"Ahmedabad, Gujarat",TCS,Technology,4,17208,7916,9292,Mid-Market
+43,2026-04-12,2026-04,"Mumbai, Maharashtra",HUL,FMCG,17,76491,39783,36708,Enterprise
+414,2026-04-13,2026-04,"Amritsar, Punjab",SBI,Finance,14,5325,2840,2485,SMB
+344,2026-04-13,2026-04,"Chennai, Tamil Nadu",SBI,Finance,7,2898,1634,1264,SMB
+508,2026-04-13,2026-04,"New Delhi, Delhi",SBI,Finance,2,1008,603,405,SMB
+158,2026-04-13,2026-04,"Bengaluru, Karnataka",ITC Limited,FMCG,14,3871,1799,2072,SMB
+48,2026-04-14,2026-04,"Hyderabad, Telangana",Infosys,Technology,13,29379,13854,15525,Enterprise
+609,2026-04-15,2026-04,"Kolkata, West Bengal",Bharti Airtel,Telecom,8,6632,3375,3257,SMB
+683,2026-04-15,2026-04,"Amritsar, Punjab",ICICI Bank,Finance,8,13904,6802,7102,Enterprise
+82,2026-04-15,2026-04,"Bhopal, Madhya Pradesh",ITC Limited,FMCG,1,471,214,257,Mid-Market
+359,2026-04-15,2026-04,"Lucknow, Uttar Pradesh",Infosys,Technology,10,7955,3788,4167,SMB
+676,2026-04-17,2026-04,"Amritsar, Punjab",L&T,Engineering,14,30779,17552,13227,SMB
+553,2026-04-18,2026-04,"Kochi, Kerala",Reliance Industries,Energy,9,36067,21230,14837,Enterprise
+62,2026-04-18,2026-04,"Bengaluru, Karnataka",Bharti Airtel,Telecom,2,1750,823,927,SMB
+363,2026-04-19,2026-04,"Kochi, Kerala",Infosys,Technology,7,18700,9214,9486,Enterprise
+481,2026-04-21,2026-04,"Amritsar, Punjab",ITC Limited,FMCG,14,3199,1862,1337,SMB
+207,2026-04-21,2026-04,"Bengaluru, Karnataka",HUL,FMCG,8,31331,14340,16991,Enterprise
+413,2026-04-22,2026-04,"Mumbai, Maharashtra",SBI,Finance,16,22560,12224,10336,Enterprise
+79,2026-04-23,2026-04,"Bhopal, Madhya Pradesh",HUL,FMCG,8,36409,16603,19806,Enterprise
+715,2026-04-24,2026-04,"Bengaluru, Karnataka",TCS,Technology,9,59340,31243,28097,Enterprise
+73,2026-04-24,2026-04,"Kolkata, West Bengal",HDFC Bank,Finance,6,5125,3012,2113,SMB
+205,2026-04-24,2026-04,"Lucknow, Uttar Pradesh",TCS,Technology,8,51086,28246,22840,Enterprise
+640,2026-04-25,2026-04,"Amritsar, Punjab",HUL,FMCG,3,7684,4339,3345,Mid-Market
+257,2026-04-25,2026-04,"Bengaluru, Karnataka",ITC Limited,FMCG,16,8165,4829,3336,Mid-Market
+110,2026-04-25,2026-04,"Kolkata, West Bengal",HUL,FMCG,11,16527,9824,6703,SMB
+655,2026-04-25,2026-04,"Ahmedabad, Gujarat",HUL,FMCG,5,17318,9095,8223,Enterprise
+539,2026-04-26,2026-04,"Bengaluru, Karnataka",ITC Limited,FMCG,2,934,456,478,Mid-Market
+268,2026-04-26,2026-04,"Chennai, Tamil Nadu",ITC Limited,FMCG,4,844,442,402,SMB
+703,2026-05-01,2026-05,"Kochi, Kerala",Bharti Airtel,Telecom,13,26489,14160,12329,Enterprise
+306,2026-05-02,2026-05,"Kochi, Kerala",TCS,Technology,10,44771,25179,19592,Mid-Market
+116,2026-05-02,2026-05,"New Delhi, Delhi",HUL,FMCG,3,12903,7186,5717,Enterprise
+506,2026-05-03,2026-05,"Ahmedabad, Gujarat",SBI,Finance,2,2281,1244,1037,Enterprise
+442,2026-05-03,2026-05,"Mumbai, Maharashtra",Reliance Industries,Energy,12,19023,10923,8100,SMB
+420,2026-05-03,2026-05,"Ahmedabad, Gujarat",ITC Limited,FMCG,7,3278,1916,1362,Mid-Market
+671,2026-05-03,2026-05,"Hyderabad, Telangana",Infosys,Technology,10,14537,6626,7911,Mid-Market
+441,2026-05-04,2026-05,"Bengaluru, Karnataka",TCS,Technology,2,5058,2826,2232,SMB
+192,2026-05-05,2026-05,"Bengaluru, Karnataka",L&T,Engineering,3,16185,8921,7264,Enterprise
+370,2026-05-05,2026-05,"Mumbai, Maharashtra",Bharti Airtel,Telecom,7,9268,4310,4958,Mid-Market
+385,2026-05-05,2026-05,"Kolkata, West Bengal",Bharti Airtel,Telecom,12,14910,6797,8113,Mid-Market
+277,2026-05-05,2026-05,"Ahmedabad, Gujarat",TCS,Technology,8,36575,20631,15944,Mid-Market
+77,2026-05-06,2026-05,"Mumbai, Maharashtra",HUL,FMCG,2,6544,2995,3549,Enterprise
+654,2026-05-07,2026-05,"Amritsar, Punjab",ICICI Bank,Finance,1,2198,1275,923,Enterprise
+96,2026-05-07,2026-05,"Hyderabad, Telangana",Bharti Airtel,Telecom,6,15392,9224,6168,Enterprise
+475,2026-05-07,2026-05,"Amritsar, Punjab",Bharti Airtel,Telecom,15,36744,19251,17493,Enterprise
+543,2026-05-08,2026-05,"Jaipur, Rajasthan",Reliance Industries,Energy,1,1301,597,704,SMB
+684,2026-05-08,2026-05,"Ahmedabad, Gujarat",Reliance Industries,Energy,3,5136,2563,2573,SMB
+692,2026-05-08,2026-05,"Chennai, Tamil Nadu",Reliance Industries,Energy,3,10296,4876,5420,Enterprise
+325,2026-05-08,2026-05,"Kolkata, West Bengal",TCS,Technology,11,22578,12483,10095,SMB
+182,2026-05-09,2026-05,"Hyderabad, Telangana",ITC Limited,FMCG,15,9931,4561,5370,Enterprise
+16,2026-05-09,2026-05,"Chennai, Tamil Nadu",Infosys,Technology,2,5284,2743,2541,Enterprise
+321,2026-05-10,2026-05,"Amritsar, Punjab",TCS,Technology,2,10920,5030,5890,Enterprise
+588,2026-05-10,2026-05,"Kolkata, West Bengal",TCS,Technology,2,8035,3736,4299,Mid-Market
+235,2026-05-10,2026-05,"Ahmedabad, Gujarat",ICICI Bank,Finance,7,4715,2513,2202,SMB
+648,2026-05-12,2026-05,"Lucknow, Uttar Pradesh",SBI,Finance,7,3732,1782,1950,SMB
+51,2026-05-12,2026-05,"Amritsar, Punjab",Infosys,Technology,14,13291,6067,7224,SMB
+429,2026-05-12,2026-05,"Ahmedabad, Gujarat",ITC Limited,FMCG,8,2356,1113,1243,SMB
+230,2026-05-13,2026-05,"Mumbai, Maharashtra",HDFC Bank,Finance,6,11802,6332,5470,Mid-Market
+80,2026-05-13,2026-05,"Chennai, Tamil Nadu",TCS,Technology,8,55842,30406,25436,Enterprise
+403,2026-05-13,2026-05,"Ahmedabad, Gujarat",L&T,Engineering,14,69392,32413,36979,Enterprise
+592,2026-05-15,2026-05,"Lucknow, Uttar Pradesh",ICICI Bank,Finance,7,10655,6079,4576,Enterprise
+412,2026-05-16,2026-05,"Bhopal, Madhya Pradesh",L&T,Engineering,1,3761,1763,1998,Mid-Market
+6,2026-05-16,2026-05,"Bengaluru, Karnataka",ITC Limited,FMCG,12,3510,1751,1759,SMB
+202,2026-05-17,2026-05,"Bengaluru, Karnataka",TCS,Technology,16,56363,26665,29698,Mid-Market
+289,2026-05-17,2026-05,"Hyderabad, Telangana",HUL,FMCG,9,20920,9946,10974,Mid-Market
+214,2026-05-17,2026-05,"Ahmedabad, Gujarat",Infosys,Technology,8,7337,3813,3524,SMB
+286,2026-05-17,2026-05,"Kolkata, West Bengal",ICICI Bank,Finance,5,5924,3156,2768,Mid-Market
+303,2026-05-18,2026-05,"Kolkata, West Bengal",ITC Limited,FMCG,12,9827,5672,4155,Enterprise
+32,2026-05-18,2026-05,"Lucknow, Uttar Pradesh",HUL,FMCG,13,45718,20881,24837,Enterprise
+258,2026-05-18,2026-05,"Bengaluru, Karnataka",HUL,FMCG,9,12680,7415,5265,SMB
+621,2026-05-19,2026-05,"Bhopal, Madhya Pradesh",TCS,Technology,1,3685,1786,1899,Mid-Market
+605,2026-05-20,2026-05,"Bengaluru, Karnataka",L&T,Engineering,14,49617,28644,20973,Mid-Market
+450,2026-05-21,2026-05,"Kolkata, West Bengal",L&T,Engineering,9,18328,9259,9069,SMB
+548,2026-05-22,2026-05,"Amritsar, Punjab",HDFC Bank,Finance,15,44345,24599,19746,Enterprise
+518,2026-05-22,2026-05,"Chennai, Tamil Nadu",Infosys,Technology,4,5078,2869,2209,Mid-Market
+509,2026-05-24,2026-05,"Mumbai, Maharashtra",SBI,Finance,7,6282,3552,2730,Mid-Market
+180,2026-05-24,2026-05,"Bhopal, Madhya Pradesh",Bharti Airtel,Telecom,1,1283,730,553,Mid-Market
+633,2026-05-24,2026-05,"Kolkata, West Bengal",HUL,FMCG,7,27601,15340,12261,Enterprise
+9,2026-05-24,2026-05,"Kolkata, West Bengal",L&T,Engineering,4,8647,4072,4575,SMB
+75,2026-05-24,2026-05,"Mumbai, Maharashtra",TCS,Technology,12,50618,23464,27154,Mid-Market
+433,2026-05-25,2026-05,"Chennai, Tamil Nadu",Bharti Airtel,Telecom,11,17003,8257,8746,Mid-Market
+315,2026-05-25,2026-05,"Amritsar, Punjab",Reliance Industries,Energy,16,19147,10769,8378,SMB
+610,2026-05-25,2026-05,"Mumbai, Maharashtra",SBI,Finance,2,2512,1317,1195,Enterprise
+4,2026-05-25,2026-05,"Mumbai, Maharashtra",L&T,Engineering,12,26639,13404,13235,SMB
+503,2026-05-26,2026-05,"Hyderabad, Telangana",TCS,Technology,2,9332,4822,4510,Mid-Market
+398,2026-05-26,2026-05,"Lucknow, Uttar Pradesh",SBI,Finance,11,15258,7469,7789,Enterprise
+130,2026-05-27,2026-05,"Bhopal, Madhya Pradesh",SBI,Finance,9,4795,2724,2071,SMB
+697,2026-05-27,2026-05,"Hyderabad, Telangana",Bharti Airtel,Telecom,10,13201,6871,6330,Mid-Market
+59,2026-05-27,2026-05,"Jaipur, Rajasthan",HUL,FMCG,4,5618,3243,2375,SMB
+677,2026-05-27,2026-05,"Hyderabad, Telangana",ICICI Bank,Finance,8,16761,8626,8135,Enterprise
+603,2026-05-27,2026-05,"Lucknow, Uttar Pradesh",SBI,Finance,4,1541,863,678,SMB
+365,2026-05-27,2026-05,"Ahmedabad, Gujarat",Bharti Airtel,Telecom,13,28275,13324,14951,Enterprise
+407,2026-05-27,2026-05,"Kochi, Kerala",ITC Limited,FMCG,2,841,424,417,Mid-Market
+38,2026-05-27,2026-05,"Mumbai, Maharashtra",TCS,Technology,3,20448,9575,10873,Enterprise
+712,2026-06-01,2026-06,"Kolkata, West Bengal",L&T,Engineering,5,9705,4811,4894,SMB
+575,2026-06-02,2026-06,"Amritsar, Punjab",HUL,FMCG,16,47452,22368,25084,Mid-Market
+35,2026-06-03,2026-06,"Jaipur, Rajasthan",ITC Limited,FMCG,10,4069,1905,2164,Mid-Market
+34,2026-06-04,2026-06,"Lucknow, Uttar Pradesh",ICICI Bank,Finance,11,21579,10920,10659,Enterprise
+217,2026-06-04,2026-06,"Bhopal, Madhya Pradesh",Bharti Airtel,Telecom,5,12480,7442,5038,Enterprise
+362,2026-06-04,2026-06,"Ahmedabad, Gujarat",Reliance Industries,Energy,15,18773,8696,10077,SMB
+106,2026-06-04,2026-06,"Kochi, Kerala",Infosys,Technology,7,10785,5023,5762,Mid-Market
+650,2026-06-06,2026-06,"Amritsar, Punjab",HUL,FMCG,6,23691,11806,11885,Enterprise
+682,2026-06-06,2026-06,"Ahmedabad, Gujarat",L&T,Engineering,5,8952,4142,4810,SMB
+557,2026-06-07,2026-06,"Lucknow, Uttar Pradesh",HDFC Bank,Finance,6,14558,8478,6080,Enterprise
+574,2026-06-09,2026-06,"New Delhi, Delhi",L&T,Engineering,4,22012,10137,11875,Enterprise
+719,2026-06-09,2026-06,"Bengaluru, Karnataka",ICICI Bank,Finance,16,19993,9203,10790,Mid-Market
+665,2026-06-09,2026-06,"Lucknow, Uttar Pradesh",HDFC Bank,Finance,2,1607,823,784,SMB
+402,2026-06-10,2026-06,"Jaipur, Rajasthan",ICICI Bank,Finance,2,1961,1176,785,Mid-Market
+174,2026-06-10,2026-06,"Chennai, Tamil Nadu",HDFC Bank,Finance,15,46279,26221,20058,Enterprise
+191,2026-06-10,2026-06,"Amritsar, Punjab",TCS,Technology,14,80750,44426,36324,Enterprise
+552,2026-06-11,2026-06,"Mumbai, Maharashtra",Infosys,Technology,5,14432,8022,6410,Enterprise
+7,2026-06-11,2026-06,"Mumbai, Maharashtra",ICICI Bank,Finance,3,1888,913,975,SMB
+627,2026-06-11,2026-06,"Bengaluru, Karnataka",L&T,Engineering,11,71001,35444,35557,Enterprise
+252,2026-06-11,2026-06,"Mumbai, Maharashtra",HDFC Bank,Finance,18,35524,16201,19323,Mid-Market
+485,2026-06-12,2026-06,"Lucknow, Uttar Pradesh",HDFC Bank,Finance,11,34019,15666,18353,Enterprise
+324,2026-06-12,2026-06,"Kolkata, West Bengal",ITC Limited,FMCG,6,2368,1348,1020,Mid-Market
+234,2026-06-13,2026-06,"Kolkata, West Bengal",L&T,Engineering,12,51370,26133,25237,Mid-Market
+707,2026-06-13,2026-06,"Ahmedabad, Gujarat",HUL,FMCG,15,68529,40386,28143,Enterprise
+523,2026-06-13,2026-06,"Mumbai, Maharashtra",Reliance Industries,Energy,3,7025,3450,3575,Mid-Market
+353,2026-06-14,2026-06,"Hyderabad, Telangana",Bharti Airtel,Telecom,1,671,347,324,SMB
+500,2026-06-14,2026-06,"Amritsar, Punjab",TCS,Technology,4,25507,11604,13903,Enterprise
+120,2026-06-15,2026-06,"New Delhi, Delhi",ITC Limited,FMCG,6,1541,785,756,SMB
+532,2026-06-16,2026-06,"Mumbai, Maharashtra",L&T,Engineering,12,58732,31625,27107,Enterprise
+591,2026-06-16,2026-06,"Ahmedabad, Gujarat",Infosys,Technology,13,31337,18667,12670,Enterprise
+696,2026-06-16,2026-06,"Mumbai, Maharashtra",SBI,Finance,10,4216,2104,2112,SMB
+406,2026-06-17,2026-06,"Mumbai, Maharashtra",TCS,Technology,7,29584,13730,15854,Mid-Market
+716,2026-06-20,2026-06,"Mumbai, Maharashtra",Bharti Airtel,Telecom,5,6415,3511,2904,Mid-Market
+173,2026-06-20,2026-06,"Bengaluru, Karnataka",L&T,Engineering,6,22309,10870,11439,Mid-Market
+150,2026-06-21,2026-06,"Mumbai, Maharashtra",ICICI Bank,Finance,6,7361,4235,3126,Mid-Market
+680,2026-06-21,2026-06,"Bhopal, Madhya Pradesh",HDFC Bank,Finance,8,23927,12350,11577,Enterprise
+443,2026-06-21,2026-06,"Kochi, Kerala",SBI,Finance,10,9862,5307,4555,Mid-Market
+2,2026-06-21,2026-06,"Amritsar, Punjab",ITC Limited,FMCG,3,730,369,361,SMB
+453,2026-06-22,2026-06,"Amritsar, Punjab",L&T,Engineering,10,43177,22034,21143,Mid-Market
+231,2026-06-23,2026-06,"Bhopal, Madhya Pradesh",TCS,Technology,6,13135,7823,5312,SMB
+620,2026-06-23,2026-06,"Amritsar, Punjab",ICICI Bank,Finance,5,5788,2692,3096,Mid-Market
+378,2026-06-25,2026-06,"New Delhi, Delhi",Infosys,Technology,19,25472,12613,12859,Mid-Market
+408,2026-06-25,2026-06,"Lucknow, Uttar Pradesh",ICICI Bank,Finance,1,1755,856,899,Enterprise
+193,2026-06-26,2026-06,"Jaipur, Rajasthan",HDFC Bank,Finance,8,8667,4693,3974,SMB
+709,2026-06-26,2026-06,"Bhopal, Madhya Pradesh",Bharti Airtel,Telecom,5,3229,1546,1683,SMB
+478,2026-06-26,2026-06,"Lucknow, Uttar Pradesh",TCS,Technology,8,30006,14801,15205,Mid-Market
+254,2026-06-26,2026-06,"Bengaluru, Karnataka",HDFC Bank,Finance,14,32696,17336,15360,Enterprise
+49,2026-06-26,2026-06,"Hyderabad, Telangana",TCS,Technology,3,16346,7407,8939,Enterprise
+502,2026-06-26,2026-06,"Kochi, Kerala",SBI,Finance,9,4197,2299,1898,SMB
+625,2026-06-28,2026-06,"Kolkata, West Bengal",HDFC Bank,Finance,7,6046,3013,3033,SMB
+643,2026-07-01,2026-07,"Mumbai, Maharashtra",ICICI Bank,Finance,13,26726,12941,13785,Enterprise
+690,2026-07-01,2026-07,"Chennai, Tamil Nadu",Bharti Airtel,Telecom,1,1895,1012,883,Enterprise
+560,2026-07-01,2026-07,"Kochi, Kerala",Bharti Airtel,Telecom,9,12794,6270,6524,Mid-Market
+720,2026-07-02,2026-07,"Hyderabad, Telangana",HDFC Bank,Finance,14,10994,5600,5394,SMB
+423,2026-07-02,2026-07,"Mumbai, Maharashtra",ICICI Bank,Finance,5,3764,1811,1953,SMB
+89,2026-07-02,2026-07,"Ahmedabad, Gujarat",ICICI Bank,Finance,4,4747,2539,2208,Mid-Market
+634,2026-07-03,2026-07,"Kochi, Kerala",HUL,FMCG,10,27597,15218,12379,Mid-Market
+246,2026-07-04,2026-07,"Kolkata, West Bengal",TCS,Technology,10,72053,35497,36556,Enterprise
+392,2026-07-04,2026-07,"Mumbai, Maharashtra",Bharti Airtel,Telecom,14,10920,6317,4603,SMB
+72,2026-07-04,2026-07,"Bengaluru, Karnataka",ICICI Bank,Finance,12,11284,5846,5438,Mid-Market
+87,2026-07-04,2026-07,"Bhopal, Madhya Pradesh",HDFC Bank,Finance,5,14008,7637,6371,Enterprise
+706,2026-07-05,2026-07,"Mumbai, Maharashtra",L&T,Engineering,13,55320,30809,24511,Mid-Market
+70,2026-07-05,2026-07,"Lucknow, Uttar Pradesh",HUL,FMCG,11,15126,7660,7466,SMB
+672,2026-07-07,2026-07,"Hyderabad, Telangana",Bharti Airtel,Telecom,9,21542,11062,10480,Enterprise
+166,2026-07-07,2026-07,"Ahmedabad, Gujarat",TCS,Technology,12,87601,51268,36333,Enterprise
+168,2026-07-07,2026-07,"Lucknow, Uttar Pradesh",ICICI Bank,Finance,12,23162,12307,10855,Enterprise
+501,2026-07-07,2026-07,"Mumbai, Maharashtra",ITC Limited,FMCG,2,1034,588,446,Mid-Market
+459,2026-07-07,2026-07,"New Delhi, Delhi",TCS,Technology,8,33454,19631,13823,Mid-Market
+630,2026-07-08,2026-07,"Kolkata, West Bengal",ICICI Bank,Finance,1,583,328,255,SMB
+377,2026-07-08,2026-07,"Kochi, Kerala",SBI,Finance,7,2962,1712,1250,SMB
+397,2026-07-08,2026-07,"Jaipur, Rajasthan",HUL,FMCG,10,45513,21450,24063,Enterprise
+564,2026-07-09,2026-07,"New Delhi, Delhi",Bharti Airtel,Telecom,4,10244,4910,5334,Enterprise
+41,2026-07-09,2026-07,"Bengaluru, Karnataka",ICICI Bank,Finance,16,16976,9994,6982,Mid-Market
+427,2026-07-09,2026-07,"Mumbai, Maharashtra",ITC Limited,FMCG,15,12221,5662,6559,Enterprise
+135,2026-07-09,2026-07,"Kolkata, West Bengal",Infosys,Technology,1,2076,1202,874,Enterprise
+440,2026-07-10,2026-07,"Bengaluru, Karnataka",Infosys,Technology,9,18310,10797,7513,Enterprise
+162,2026-07-11,2026-07,"New Delhi, Delhi",ITC Limited,FMCG,4,3092,1548,1544,Enterprise
+653,2026-07-11,2026-07,"Bengaluru, Karnataka",ICICI Bank,Finance,5,3543,1768,1775,SMB
+360,2026-07-11,2026-07,"Chennai, Tamil Nadu",ITC Limited,FMCG,15,7376,3557,3819,Mid-Market
+550,2026-07-12,2026-07,"New Delhi, Delhi",Infosys,Technology,10,8599,4274,4325,SMB
+521,2026-07-12,2026-07,"Jaipur, Rajasthan",SBI,Finance,1,1300,609,691,Enterprise
+395,2026-07-12,2026-07,"Amritsar, Punjab",Infosys,Technology,7,5319,2794,2525,SMB
+209,2026-07-12,2026-07,"New Delhi, Delhi",Infosys,Technology,15,36418,21266,15152,Enterprise
+578,2026-07-14,2026-07,"Jaipur, Rajasthan",Infosys,Technology,9,20793,9370,11423,Enterprise
+474,2026-07-15,2026-07,"Kolkata, West Bengal",ITC Limited,FMCG,1,214,116,98,SMB
+334,2026-07-15,2026-07,"Kolkata, West Bengal",SBI,Finance,3,3410,1534,1876,Enterprise
+345,2026-07-16,2026-07,"Chennai, Tamil Nadu",Reliance Industries,Energy,3,4588,2253,2335,SMB
+418,2026-07-17,2026-07,"Ahmedabad, Gujarat",Bharti Airtel,Telecom,11,19843,8943,10900,Enterprise
+25,2026-07-17,2026-07,"Kolkata, West Bengal",Infosys,Technology,1,1788,933,855,Mid-Market
+204,2026-07-17,2026-07,"Amritsar, Punjab",HDFC Bank,Finance,15,42830,19992,22838,Enterprise
+530,2026-07-18,2026-07,"Jaipur, Rajasthan",L&T,Engineering,6,37612,19499,18113,Enterprise
+616,2026-07-19,2026-07,"Lucknow, Uttar Pradesh",SBI,Finance,10,13690,8100,5590,Enterprise
+590,2026-07-19,2026-07,"Kochi, Kerala",HUL,FMCG,13,30263,14139,16124,Mid-Market
+384,2026-07-20,2026-07,"Bhopal, Madhya Pradesh",ICICI Bank,Finance,2,2326,1232,1094,Mid-Market
+76,2026-07-20,2026-07,"Kochi, Kerala",L&T,Engineering,4,20321,11512,8809,Enterprise
+431,2026-07-20,2026-07,"Amritsar, Punjab",HDFC Bank,Finance,7,6520,3386,3134,SMB
+340,2026-07-21,2026-07,"Kochi, Kerala",ICICI Bank,Finance,3,1926,1107,819,SMB
+419,2026-07-21,2026-07,"Bhopal, Madhya Pradesh",HUL,FMCG,5,20052,10335,9717,Enterprise
+113,2026-07-21,2026-07,"Hyderabad, Telangana",Infosys,Technology,1,2693,1409,1284,Enterprise
+299,2026-07-21,2026-07,"Bengaluru, Karnataka",ITC Limited,FMCG,8,1759,840,919,SMB
+356,2026-07-21,2026-07,"Bhopal, Madhya Pradesh",TCS,Technology,11,24602,11359,13243,SMB
+595,2026-07-22,2026-07,"New Delhi, Delhi",HUL,FMCG,18,75195,41075,34120,Enterprise
+585,2026-07-23,2026-07,"Bhopal, Madhya Pradesh",SBI,Finance,8,3491,1577,1914,SMB
+669,2026-07-23,2026-07,"Amritsar, Punjab",L&T,Engineering,10,33644,15408,18236,Mid-Market
+361,2026-07-25,2026-07,"Hyderabad, Telangana",Infosys,Technology,4,10184,5998,4186,Enterprise
+694,2026-07-25,2026-07,"Lucknow, Uttar Pradesh",HDFC Bank,Finance,6,15453,7945,7508,Enterprise
+540,2026-07-26,2026-07,"Lucknow, Uttar Pradesh",Infosys,Technology,4,10018,4783,5235,Enterprise
+342,2026-07-27,2026-07,"Ahmedabad, Gujarat",Reliance Industries,Energy,9,38675,20336,18339,Enterprise
+232,2026-07-27,2026-07,"New Delhi, Delhi",L&T,Engineering,12,37851,18855,18996,Mid-Market
+63,2026-07-27,2026-07,"Chennai, Tamil Nadu",L&T,Engineering,12,49057,29037,20020,Mid-Market
+240,2026-07-27,2026-07,"Jaipur, Rajasthan",HUL,FMCG,1,2753,1590,1163,Mid-Market
+244,2026-07-27,2026-07,"Hyderabad, Telangana",HUL,FMCG,6,7052,4031,3021,SMB
+156,2026-07-28,2026-07,"Kochi, Kerala",HDFC Bank,Finance,7,20489,11919,8570,Enterprise

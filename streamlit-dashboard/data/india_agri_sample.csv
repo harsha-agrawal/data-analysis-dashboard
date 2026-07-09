@@ -1,0 +1,21 @@
+id,date,month,state,district,crop,season,units_acre,revenue_inr,cost_inr,profit_inr,farmer_type
+1,2025-01-15,2025-01,Maharashtra,Nashik,Onion,Rabi,12,185000,92000,93000,Small
+2,2025-01-18,2025-01,Karnataka,Belgaum,Sugarcane,Rabi,25,450000,210000,240000,Large
+3,2025-02-05,2025-02,Punjab,Ludhiana,Wheat,Rabi,15,320000,145000,175000,Mid-Market
+4,2025-02-12,2025-02,Gujarat,Rajkot,Cotton,Kharif,8,125000,68000,57000,Marginal
+5,2025-03-01,2025-03,Tamil Nadu,Coimbatore,Maize,Summer,10,140000,75000,65000,Small
+6,2025-03-10,2025-03,Uttar Pradesh,Bareilly,Sugarcane,Rabi,30,580000,290000,290000,Large
+7,2025-04-05,2025-04,Maharashtra,Nagpur,Oranges,Kharif,5,250000,110000,140000,Mid-Market
+8,2025-04-20,2025-04,West Bengal,Hooghly,Rice,Kharif,14,195000,98000,97000,Small
+9,2025-05-12,2025-05,Rajasthan,Jodhpur,Bajra,Kharif,20,110000,55000,55000,Marginal
+10,2025-05-25,2025-05,Haryana,Karnal,Rice,Kharif,18,280000,140000,140000,Mid-Market
+11,2025-06-05,2025-06,Bihar,Patna,Maize,Kharif,12,135000,72000,63000,Small
+12,2025-06-15,2025-06,Madhya Pradesh,Indore,Soybean,Kharif,22,290000,150000,140000,Large
+13,2025-07-01,2025-07,Andhra Pradesh,Guntur,Chilli,Kharif,6,310000,140000,170000,Mid-Market
+14,2025-07-20,2025-07,Telangana,Warangal,Cotton,Kharif,10,165000,85000,80000,Small
+15,2025-08-05,2025-08,Kerala,Idukki,Pepper,Kharif,3,420000,180000,240000,Large
+16,2025-08-22,2025-08,Assam,Jorhat,Tea,Kharif,8,650000,320000,330000,Large
+17,2025-09-10,2025-09,Odisha,Cuttack,Rice,Kharif,11,145000,75000,70000,Small
+18,2025-09-28,2025-09,Gujarat,Anand,Tobacco,Rabi,7,210000,105000,105000,Mid-Market
+19,2025-10-15,2025-10,Maharashtra,Jalgaon,Banana,Kharif,9,380000,170000,210000,Large
+20,2025-10-30,2025-10,Punjab,Amritsar,Wheat,Rabi,16,350000,160000,190000,Mid-Market
